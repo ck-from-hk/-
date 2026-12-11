@@ -1,3 +1,19 @@
+# Changelog
+
+本檔案記錄主要版本變更。格式參考 Keep a Changelog；舊版本未有確實日期者不另行推測。
+
+## [Unreleased]
+
+### Changed
+- 授權統一為 CC0 1.0（與 LICENSE 一致），README 修正徽章、截圖與目錄說明。
+- 無障礙：主選單與字根卡支援鍵盤焦點與 Enter／Space、統計與候選字區加 aria-live、焦點外框可見。
+- 移除不存在的選配 script 引用（words_dict.js、multi-1~3.js、簡體 limit.js），避免載入 404。
+- 教學檔加入 meta description、noscript 與靜態目錄摘要。
+- CSS：小字對比提升、支援 prefers-reduced-motion、教學內文可選取。
+
+### Removed
+- temp/ 內測試檔案（保留目錄）、generator 舊版（old.html、old2.html、generator-v08.html）。
+
 0.89rc
 
 修復教材修改器，教學拆碼亦有不少修正，但可能修改後出現冗餘代碼，教學檔增大了一些，不影響使用之下暫不處理
