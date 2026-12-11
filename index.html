@@ -8,7 +8,6 @@
 <script id="rawSrc" type="text/plain"></script>
 <script>document.documentElement.classList.add("js")</script>
 <script src="chinese_dict.js" onerror="void 0"></script>
-<script src="words_dict.js" onerror="void 0"></script>
 <script src="limit.js" onerror="void 0"></script>
 <script src="multi-1.js" onerror="void 0"></script>
 <script src="multi-2.js" onerror="void 0"></script>
@@ -68,11 +67,11 @@ body.handheld-land .dos-screen{transform-origin:top center}
 .char-cell{text-align:center;font-size:20px;font-weight:bold;line-height:1;height:100%;display:flex;align-items:center;justify-content:center}
 .typed-row .char-cell.correct{color:#00f}
 .typed-row .char-cell.wrong{color:#f00}
-.typed-row .char-cell.skipped{color:#888}
+.typed-row .char-cell.skipped{color:#c9c9c9}
 .typed-row .char-cell.active-cursor{background:rgba(0,0,255,.18);border-bottom:2px solid #00f}
 .prompt-row{background:rgba(0,0,0,.04)}
 .prompt-row .char-cell{color:#000}
-.prompt-row .char-cell.skipped{color:#888}
+.prompt-row .char-cell.skipped{color:#c9c9c9}
 .exam-line-17{border-top:1px solid #000;color:#800000;background:#c8ccc8;padding:0 8px;font-size:18px;font-weight:bold;gap:14px}
 .exam-line-18{background:#b8bcb8;color:#000;padding:0 8px;font-size:18px;font-weight:bold;justify-content:space-between;border-top:1px dotted #666}
 .compose-box{display:inline-flex;align-items:center;gap:12px}
@@ -118,6 +117,11 @@ body.handheld-land .dos-screen{transform-origin:top center}
 html.js #jsNote{display:none}
 @media(max-width:480px){.dos-screen{transform:scale(.4)}}
 @media(min-width:481px)and(max-width:768px){.dos-screen{transform:scale(.6)}}
+
+/* Accessibility & CSS polish (P0/P2) */
+:focus-visible{outline:3px dashed #ff0!important;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.dos-main-title{margin:0}
 </style>
 </head>
 <body>
@@ -126,22 +130,22 @@ html.js #jsNote{display:none}
 <div class="dos-screen" id="dosScreen">
 <div class="dos-exit-screen" id="dosExitScreen">
 <div style="line-height:1.7"><div>感謝使用《快快快樂學倉頡》！</div><div>程式結束。</div><div id="exitPoemSummaryBox" data-exit-poem="1" style="background:rgba(0,25,22,.85);border:2px double #5ff;padding:10px 24px;margin:10px auto;display:inline-block;text-align:center;font-size:16px;line-height:1.85;color:#fff;letter-spacing:1.5px;font-family:'BiauKaiHK','DFKai-SB','標楷體',serif"><div style="color:#0ff;font-size:13.5px;font-weight:bold;margin-bottom:3px">【倉頡取碼心法總訣】</div><div>由上而下左至右，由外而內視覺求。</div><div>連體首次三尾四，字首頭尾兩碼收。</div><div>字身至多取三碼，合體五碼即封頭。</div><!-- END_EXIT_POEM --></div><br><div>C:\CANGJIE&gt;<span class="dos-cursor"></span></div></div>
-<div style="border-top:1px dashed #555;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#888"><span>💡 程式已結束</span><button class="key-button" id="btnRestartDos" style="height:24px;font-size:13px">重新啟動 [Enter]</button></div>
+<div style="border-top:1px dashed #555;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#c9c9c9"><span>💡 程式已結束</span><button class="key-button" id="btnRestartDos" style="height:24px;font-size:13px">重新啟動 [Enter]</button></div>
 </div>
 <div class="dos-header" id="topHeaderBar">
 <div class="slop-logo" title="SLOP 經典標誌"><svg viewBox="0 0 120 40" width="95" height="32"><ellipse cx="60" cy="20" rx="55" ry="16" fill="none" stroke="#0ff" stroke-width="2"/><text x="50%" y="62%" text-anchor="middle" fill="#f0f" font-size="20" font-weight="900" font-style="italic" font-family="Arial">SLOP</text></svg></div>
-<div class="title-group"><div class="magenta-double-line"></div><div class="dos-main-title">快快快樂學倉頡</div><div class="magenta-double-line"></div></div>
+<div class="title-group"><div class="magenta-double-line"></div><h1 class="dos-main-title">快快快樂學倉頡</h1><div class="magenta-double-line"></div></div>
 </div>
-<div class="dos-stage">
-<div class="menu-panel" id="mainMenuPanel">
+<div class="dos-stage" role="main">
+<div class="menu-panel" id="mainMenuPanel" role="menu" aria-label="主選單">
 <div id="jsNote">⚠️ 此預覽已停用 JavaScript，程式無法執行。<br>iOS 請改用網頁版連結，或傳送至電腦開啟。</div>
-<div class="menu-item-row selected" data-i="1" onclick="__menuGo(1)"><div class="menu-check-box"></div><div class="menu-num">1</div><div class="menu-btn">軟體簡介</div></div>
-<div class="menu-item-row" data-i="2" onclick="__menuGo(2)"><div class="menu-check-box"></div><div class="menu-num">2</div><div class="menu-btn">倉頡入門</div></div>
-<div class="menu-item-row" data-i="3" onclick="__menuGo(3)"><div class="menu-check-box"></div><div class="menu-num">3</div><div class="menu-btn">打字練習</div></div>
-<div class="menu-item-row" data-i="4" onclick="__menuGo(4)"><div class="menu-check-box"></div><div class="menu-num">4</div><div class="menu-btn">實力測驗</div></div>
-<div class="menu-item-row" data-i="5" onclick="__menuGo(5)"><div class="menu-check-box"></div><div class="menu-num">5</div><div class="menu-btn">倉頡查碼</div></div>
-<div class="menu-item-row" data-i="6" onclick="__menuGo(6)"><div class="menu-check-box"></div><div class="menu-num">6</div><div class="menu-btn">最佳成績排行榜</div></div>
-<div class="menu-item-row" data-i="7" onclick="__menuGo(7)"><div class="menu-check-box"><div class="sound-indicator" id="soundDot" style="display:none"></div></div><div class="menu-num">7</div><div class="menu-btn">音效</div></div>
+<div class="menu-item-row selected" data-i="1" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(1)"><div class="menu-check-box"></div><div class="menu-num">1</div><div class="menu-btn">軟體簡介</div></div>
+<div class="menu-item-row" data-i="2" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(2)"><div class="menu-check-box"></div><div class="menu-num">2</div><div class="menu-btn">倉頡入門</div></div>
+<div class="menu-item-row" data-i="3" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(3)"><div class="menu-check-box"></div><div class="menu-num">3</div><div class="menu-btn">打字練習</div></div>
+<div class="menu-item-row" data-i="4" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(4)"><div class="menu-check-box"></div><div class="menu-num">4</div><div class="menu-btn">實力測驗</div></div>
+<div class="menu-item-row" data-i="5" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(5)"><div class="menu-check-box"></div><div class="menu-num">5</div><div class="menu-btn">倉頡查碼</div></div>
+<div class="menu-item-row" data-i="6" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(6)"><div class="menu-check-box"></div><div class="menu-num">6</div><div class="menu-btn">最佳成績排行榜</div></div>
+<div class="menu-item-row" data-i="7" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(7)"><div class="menu-check-box"><div class="sound-indicator" id="soundDot" style="display:none"></div></div><div class="menu-num">7</div><div class="menu-btn">音效</div></div>
 </div>
 <div class="exit-dialog-box" id="exitConfirmDialog">
 <div class="dialog-title"><span>離開確認</span><span style="font-size:12px;color:#555">[Y/X]</span></div>
@@ -184,9 +188,9 @@ html.js #jsNote{display:none}
 </div>
 <div class="exam-18-screen" id="exam18Screen">
 <div class="exam-line exam-line-status1"><span id="exam18Title">【實力測驗】電腦命題</span><span id="exam18Timer">剩餘時間：05:00（按首碼開始計時）</span></div>
-<div class="exam-line exam-line-status2"><span id="exam18Stats">已輸入：0（正確：0 錯誤：0）｜準確率：0%｜速度：0.0字/分</span><span>[Space]上字 [1-9]選字 [Z]萬用 [Esc]清除/退出</span></div>
+<div class="exam-line exam-line-status2"><span id="exam18Stats" aria-live="polite">已輸入：0（正確：0 錯誤：0）｜準確率：0%｜速度：0.0字/分</span><span>[Space]上字 [1-9]選字 [Z]萬用 [Esc]清除/退出</span></div>
 <div id="exam7GroupsContainer" style="display:flex;flex-direction:column;flex:14;min-height:0;width:100%"></div>
-<div class="exam-line exam-line-17"><span>重碼選字：</span><span id="candidateListText" style="color:#000080">（無重碼）</span></div>
+<div class="exam-line exam-line-17"><span>重碼選字：</span><span id="candidateListText" aria-live="polite" style="color:#000080">（無重碼）</span></div>
 <div class="exam-line exam-line-18"><div class="compose-box"><span>倉頡字根：</span><span class="compose-radicals" id="line18Radicals">&nbsp;</span><span>即時預覽：</span><span class="compose-preview-char" id="line18PreviewChar">&nbsp;</span></div><span id="line18HintMsg" style="font-size:14px;color:#333">按「?」可反查字碼</span></div>
 </div>
 <div class="result-view" id="resultView">
@@ -222,7 +226,7 @@ html.js #jsNote{display:none}
 <div class="sub-win-title"><span>🏆 最佳成績排行榜</span><span style="font-size:13px;color:#aaa" id="lbStatusHint">[Esc] 返回</span></div>
 <div style="max-height:260px;overflow-y:auto"><table class="retro-table"><thead><tr><th>名次</th><th>姓名</th><th>模式</th><th>時長</th><th>速度</th><th>準確率</th><th>日期</th></tr></thead><tbody id="lbTableBody"></tbody></table></div>
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;flex-wrap:wrap;gap:6px"><div style="display:flex;gap:8px"><button class="key-button" id="clearLbBtn" style="color:#800000">重置</button><button class="key-button" id="exportDictBtn" style="color:#000080">匯出碼表 .tt</button><button class="key-button" id="exportDictJsBtn" style="color:#000080">匯出 .js</button><button class="key-button" id="exportSelfHtmlBtn" style="color:#004000">💾 下載本網頁 .html</button></div><button class="key-button" id="closeLbBtn">返回 [Esc]</button></div>
-<div style="font-size:11px;color:#888;margin-top:4px">💡 「匯出 .js」：下載 chinese_dict.js，與本程式 HTML 放同一資料夾，開啟即自動載入擴充字庫</div>
+<div style="font-size:11px;color:#c9c9c9;margin-top:4px">💡 「匯出 .js」：下載 chinese_dict.js，與本程式 HTML 放同一資料夾，開啟即自動載入擴充字庫</div>
 </div>
 <div class="sub-window" id="aboutWindow" style="max-width:640px">
 <div class="sub-win-title"><span>軟體簡介</span><span style="font-size:13px;color:#aaa">[Esc] 返回</span></div>
@@ -250,7 +254,7 @@ html.js #jsNote{display:none}
 • 畫面底部之 Enter／Esc／↑↓ 按鈕等同實體鍵盤；偵測到實體鍵盤輸入後，虛擬鍵盤自動隱藏，<b>再點觸螢幕即自動喚回</b>——實體／虛擬鍵盤可隨時交替使用，毋須重新整理。<br>• 主選單第 7 項「音效」之方格亮燈（青點）即代表音效開啟。
 <div style="margin-top:12px;font-weight:bold;color:#ff5">▶ 簡體倉頡特別版《快快快樂學簡倉》</div>
 • 如欲練習或測驗<b>簡體字與繁簡通用字</b>的倉頡拆碼（完整收錄《通用規範漢字表》8,105 字、分一／二／三級字練習範圍、繁體字查簡體碼、繁體文章自動轉簡體測驗及簡體拆字口訣），歡迎進入姊妹作《快快快樂學簡倉》：<br>• <a href="https://ck-from-hk.github.io/-/simp/" target="_blank" rel="noopener" style="color:#5ff;font-weight:bold;text-decoration:underline">🔗 前往《快快快樂學簡倉》（https://ck-from-hk.github.io/-/simp/）</a>
-<div style="margin-top:14px;text-align:right"><span style="color:#888;font-family:Consolas,monospace;margin-right:16px">v0.89</span><a href="https://github.com/ck-from-hk/-" target="_blank" rel="noopener" style="color:#5ff;font-weight:bold;text-decoration:none">🔗 專案主頁</a></div>
+<div style="margin-top:14px;text-align:right"><span style="color:#c9c9c9;font-family:Consolas,monospace;margin-right:16px">v0.89</span><a href="https://github.com/ck-from-hk/-" target="_blank" rel="noopener" style="color:#5ff;font-weight:bold;text-decoration:none">🔗 專案主頁</a></div>
 </div>
 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px">
 <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -299,8 +303,8 @@ html.js #jsNote{display:none}
 </div>
 <div id="touchKeypad">
 <div id="kpFloatBar">
-<span id="kpPosLabel" class="kp-pill" onclick="cycleKeypadPos()">▣ 原大</span>
-<span id="kpModeLabel" class="kp-pill" onclick="toggleKeypad()">⇄ 字根</span>
+<span id="kpPosLabel" class="kp-pill" role="button" tabindex="0" data-a11y-btn onclick="cycleKeypadPos()">▣ 原大</span>
+<span id="kpModeLabel" class="kp-pill" role="button" tabindex="0" data-a11y-btn onclick="toggleKeypad()">⇄ 字根</span>
 </div>
 <div id="kpAbc"></div>
 <div id="kpRad" style="display:none"></div>
@@ -591,13 +595,9 @@ function menuAction(i){
   if(i!==7)sound.key();
   if(i===2){
     const f="tutorial.html";
-    const s=document.createElement("script"),oldErr=window.onerror;
-    const fin=ok=>{window.onerror=oldErr;s.remove();ok?location.href=f:setView("TUTORIAL")};
-    window.onerror=()=>true;
-    s.onload=()=>fin(true);
-    s.onerror=()=>fin(false);
-    s.src=f;
-    return document.head.appendChild(s);
+    if(location.protocol==="file:"){location.href=f;return;}
+    fetch(f,{method:"HEAD"}).then(r=>{r.ok?location.href=f:setView("TUTORIAL")}).catch(()=>setView("TUTORIAL"));
+    return;
   }
   const m=["","ABOUT","TUTORIAL","PRACTICE","EXAM_SETUP","QUERY","LEADERBOARD"];
   if(i>=1&&i<=6)setView(m[i]);
@@ -608,7 +608,7 @@ function menuAction(i){
 }
 let __menuLast=0;
 window.__menuGo=i=>{try{const now=Date.now();if(now-__menuLast<250||S.view!=="MENU")return;__menuLast=now;S.sel=i;updateMenu();menuAction(i)}catch(e){}};
-function buildMenu(){$("mainMenuPanel").innerHTML=MENU_ITEMS.map((t,i)=>`<div class="menu-item-row${i+1===S.sel?" selected":""}" data-i="${i+1}" onclick="__menuGo(${i+1})"><div class="menu-check-box">${i===6?`<div class="sound-indicator" id="soundDot" style="display:${sound.en?"block":"none"}"></div>`:""}</div><div class="menu-num">${i+1}</div><div class="menu-btn">${t}</div></div>`).join("")}
+function buildMenu(){$("mainMenuPanel").innerHTML=MENU_ITEMS.map((t,i)=>`<div class="menu-item-row${i+1===S.sel?" selected":""}" data-i="${i+1}" role="menuitem" tabindex="0" data-a11y-btn onclick="__menuGo(${i+1})"><div class="menu-check-box">${i===6?`<div class="sound-indicator" id="soundDot" style="display:${sound.en?"block":"none"}"></div>`:""}</div><div class="menu-num">${i+1}</div><div class="menu-btn">${esc(t)}</div></div>`).join("")}
 function updateMenu(){document.querySelectorAll("#mainMenuPanel .menu-item-row").forEach(r=>r.classList.toggle("selected",+r.dataset.i===S.sel))}
 
 function getCommonChars(){
@@ -759,7 +759,7 @@ function renderExam(){
   if(S.cpage>=pages)S.cpage=0;
   const disp=S.cand.slice(S.cpage*9,S.cpage*9+9),hasPre=(S.cbuf.includes("Z")&&hasZMatch(S.cbuf))||PREF.has(S.cbuf);
   if(tot>1||(S.cbuf.includes("Z")&&tot===1)){
-    cand.innerHTML=disp.map((ch,i)=>`<span class="cand-item" data-i="${i}" style="background:#000080;color:#ff5;padding:2px 8px;margin-right:6px;border:1px solid #ff0;cursor:pointer;display:inline-block">[${i+1}]${ch}</span>`).join("")+(pages>1?`<span style="color:#004080;font-size:14px">（第${S.cpage+1}/${pages}頁）</span>`:"");
+    cand.innerHTML=disp.map((ch,i)=>`<span class="cand-item" data-i="${i}" style="background:#000080;color:#ff5;padding:2px 8px;margin-right:6px;border:1px solid #ff0;cursor:pointer;display:inline-block">[${i+1}]${esc(ch)}</span>`).join("")+(pages>1?`<span style="color:#004080;font-size:14px">（第${S.cpage+1}/${pages}頁）</span>`:"");
     cand.querySelectorAll(".cand-item").forEach(sp=>sp.addEventListener("pointerdown",ev=>{ev.preventDefault();const i=+sp.dataset.i;if(i<disp.length&&target()){startTimer();sound.key();commit(disp[i])}}));
   }else cand.innerHTML=S.cbuf&&!tot?(hasPre?'<span style="color:#000080">（尚有前綴，繼續輸入或按「?」反查）</span>':'<span style="color:#c00">（無匹配 — 請修正）</span>'):'<span style="color:#000080">（無重碼）</span>';
   $("line18Radicals").innerHTML=S.cbuf?esc([...S.cbuf].map(k=>`${k}(${CJM[k]||k}) `).join("")):"&nbsp;";
@@ -1083,6 +1083,13 @@ function scopeChars(scope){
   const src=scope==="L1"?Object.keys(T1000):scope==="L2"?Object.keys(SIMP):Object.keys(T5000);
   return src.filter(c=>isSingleHan(c));
 }
+</script>
+<script>
+document.addEventListener("keydown",function(e){
+  if(e.key!=="Enter"&&e.key!==" ")return;
+  var t=e.target&&e.target.closest?e.target.closest("[data-a11y-btn]"):null;
+  if(t){e.preventDefault();e.stopPropagation();t.click();}
+},true);
 </script>
 </body>
 </html>

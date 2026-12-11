@@ -1,8 +1,8 @@
 # 快快快樂學倉頡
 
 ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20Offline-005a52)
-![Size](https://img.shields.io/badge/size-~100%20KB%20HTML-informational)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Size](https://img.shields.io/badge/size-~150%20KB%20HTML-informational)
+![License](https://img.shields.io/badge/license-CC0%201.0-green)
 ![Engine](https://img.shields.io/badge/engine-Vanilla%20JS-000000)
 
 > 九十年代 DOS 打字教學程式致敬之作——單一 HTML 檔，毋須安裝、毋須連網即可完整執行。
@@ -11,12 +11,16 @@
 https://ck-from-hk.github.io/-/
 ^按此即可遊玩
 
+![主選單截圖](screenshots/pc.png)
+
+![iOS 截圖](screenshots/iOS1.jpeg)
+
 亦可下載後離線使用
 
 字庫和詞庫等可用generator/index.html生成
 生成器直接使用： https://ck-from-hk.github.io/-/generator
 
-簡體倉頡教學及練習特別版(0.825-0.88限定)：　https://ck-from-hk.github.io/-/simp
+簡體倉頡教學及練習特別版：　https://ck-from-hk.github.io/-/simp
 
 本網址
 https://github.com/ck-from-hk/-/
@@ -51,7 +55,6 @@ https://github.com/ck-from-hk/-/
 |---|---|---|
 | `index.html` | ✅ | 主程式（單檔包含全部 HTML／CSS／JS） |
 | `chinese_dict.js` | ⬜ 選配 | 外掛字庫：內容為 `window.EXTERNAL_CHINESE_TT="…"（.tt 碼表字串）`，與 HTML 同資料夾即自動載入 |
-| `words_dict.js` | ⬜ 選配 | 外掛題庫：內容為 `window.EXTERNAL_WORDS="詞1 詞2 …"` |
 | `chinese.tt` | ⬜ 選配 | 純文字碼表（每行「字 碼」，UTF-8 或 Big5）；http(s) 部署時同目錄自動讀取，本機可經「測驗設定」上傳（存入 IndexedDB，選一次永久記住） |
 | `.nojekyll` | ⬜ 建議（GitHub Pages） | 空檔案，令 GitHub Pages 跳過 Jekyll 處理，避免 `_` 開頭資源被忽略 |
 | `words.txt` / `*.atc` | ⬜ 選配 | 自訂命題題庫純文字檔（一行一詞或整段文章皆可），經「📂 選擇題庫資料夾」一鍵整夾匯入 |
@@ -72,7 +75,7 @@ https://github.com/ck-from-hk/-/
 2. Upload files 上傳 `index.html`（主檔必須命名為 `index.html`）及選配檔案
 3. 另建空檔 `.nojekyll`
 4. Settings → Pages → Source: *Deploy from a branch* → Branch: `main` / `/ (root)` → Save
-5. 約 1–2 分鐘後即可經 `https://<用戶名>.github.io/<儲存庫名>/` 存取
+5. 約 1–2 分鐘後即可經 `https://ck-from-hk.github.io/-/（本專案網址；fork 後請換成自己的）` 存取
 
 **方式三：Netlify Drop**
 登入後將整個資料夾拖至 [netlify.com/drop](https://app.netlify.com/drop)，即得公開網址。
@@ -105,9 +108,26 @@ https://github.com/ck-from-hk/-/
 - **emisjerry（簡睿）** — [cj_jerry.txt 倉頡碼表 Gist](https://gist.github.com/emisjerry/7a1e72688bfc4d4b5c0f9f16f1b84424)，程式內建之線上後備碼表來源（http(s) 部署且同目錄無 `chinese.tt` 時自動載入）
 - **倉頡之友** — 三代／五代碼表對照參考
 
+### 目錄結構
+
+| 路徑 | 說明 |
+|---|---|
+| `index.html` / `tutorial.html` | 繁體主程式／豪華版教學 |
+| `simp/` | 簡體版主程式與教學 |
+| `chinese_dict.js` / `limit.js` / `multi-4.js` | 選配字庫、常用字範圍、文章題庫 |
+| `generator/` | 字庫／題庫生成器與工具 |
+| `其他輸入法教學/` | 大易、五筆、行列教學 |
+| `screenshots/` | README 截圖 |
+| `temp/` | 本機測試用目錄（內容不入版控） |
+| `changelog.md` | 版本紀錄 |
+
+### 回報問題
+
+請到 [GitHub Issues](https://github.com/ck-from-hk/-/issues) 回報，並附上：瀏覽器與裝置、開啟方式（網頁版／本機檔案）、出問題的畫面與重現步驟。亦歡迎 fork 後自行修改。
+
 ### 授權
 
-本專案程式碼以 [MIT License](LICENSE) 釋出。倉頡輸入法本身無版權限制（發明人已公開放棄專利），惟所引第三方碼表請依其原始來源之授權使用。
+本專案以 [CC0 1.0 Universal](LICENSE) 釋出（公眾領域貢獻）。倉頡輸入法本身無版權限制（發明人已公開放棄專利），惟所引第三方碼表請依其原始來源之授權使用。
 
 ---
 
@@ -137,7 +157,6 @@ Also: auto-appearing virtual keyboard on touch devices (auto-hides when a physic
 |---|---|---|
 | `index.html` | ✅ | Main program (single file containing all HTML/CSS/JS) |
 | `chinese_dict.js` | ⬜ Optional | External dictionary: `window.EXTERNAL_CHINESE_TT="…"` (a `.tt`-format string); auto-loads when placed in the same folder as the HTML |
-| `words_dict.js` | ⬜ Optional | External word pool: `window.EXTERNAL_WORDS="word1 word2 …"` |
 | `chinese.tt` | ⬜ Optional | Plain-text code table (one "char code" per line, UTF-8 or Big5); auto-fetched when deployed over http(s) in the same directory, or uploaded once via Exam Setup (persisted in IndexedDB) |
 | `.nojekyll` | ⬜ Recommended on GitHub Pages | Empty file that tells GitHub Pages to skip Jekyll processing (avoids underscore-prefixed assets being ignored) |
 | `words.txt` / `*.atc` | ⬜ Optional | Custom word-pool text files (one word per line, or free-form prose), imported in bulk via "📂 Choose question folder" |
@@ -154,7 +173,7 @@ Put `index.html` (plus any optional files) in one folder and open it in a browse
 2. Upload `index.html` (must be named exactly this) plus optional files via *Upload files*
 3. Also create an empty `.nojekyll` file
 4. Settings → Pages → Source: *Deploy from a branch* → Branch: `main` / `/ (root)` → Save
-5. After 1–2 minutes the site is live at `https://<username>.github.io/<repo>/`
+5. After 1–2 minutes the site is live at `https://ck-from-hk.github.io/-/ (this project; use your own after forking)`
 
 **Option 3: Netlify Drop**
 Drag the whole folder onto [netlify.com/drop](https://app.netlify.com/drop) while signed in to get a public URL.
@@ -189,23 +208,13 @@ The app **never** uploads or syncs data to any server. Leaderboards are independ
 
 ### License
 
-Released under the [MIT License](LICENSE). The Cangjie method itself carries no copyright restriction (the inventor waived all patents); third-party code tables referenced here remain subject to their original licenses.
+Released under [CC0 1.0 Universal](LICENSE) (public domain dedication). The Cangjie method itself carries no copyright restriction (the inventor waived all patents); third-party code tables referenced here remain subject to their original licenses.
 
 ---
 
 — ck
 `
 
-## 使用提示
-
-- **授權檔**：上方 README 引用了 `LICENSE` 與 MIT——請在儲存庫加一份 MIT 授權文字檔（GitHub 新建儲存庫時可於「Add a license」直接選 MIT 自動生成）；若您想改用其他授權，同步修改 README 的授權段及徽章
-- **截圖**：GitHub README 視覺效果以一張 DOS 風格主選單截圖最佳，可後補 `![](docs/screenshot.png)` 於「簡介」段末
-- **倉頡 Wikipedia 連結**：中文段落連結含中文字符，GitHub 會自動 URL-encode，直接貼上即可正常跳轉；若您偏好穩妥，可改用英文維基連結統一兩版
-- **徽章**：`size` 及 `engine` 徽章為裝飾性，若嫌多可刪；`license` 徽章在補上 LICENSE 檔後即為實際狀態
-
----
-
-**以上都係AI gen出嚟**... 之後手動執吓
 
 項目擁有人並唔識programming languages
 
