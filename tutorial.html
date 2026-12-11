@@ -3,16 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="快快快樂學倉頡教學：廿四字根、取碼五原則、拆字指南與香港用語字速查，離線可讀。">
 <title>快快快樂學倉頡 - 倉頡入門與拆字指南（全書完整版）</title>
 <style>
 *{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 html,body{overscroll-behavior:none;margin:0;background:#111;width:100vw;height:100vh;height:100dvh;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:"BiauKaiHK","DFKai-SB","標楷體","Microsoft JhengHei",serif;overflow:hidden}
 .dos-screen{width:960px;height:540px;background:#005a52;position:relative;border:3px solid #808080;box-shadow:0 0 25px rgba(0,0,0,.9);display:flex;flex-direction:column;justify-content:space-between;transform-origin:center;flex-shrink:0}
-.dos-header{height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;flex-shrink:0}
+.dos-header{height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;flex-shrink:0}
 .slop-logo{display:flex;align-items:center;justify-content:center;width:95px;height:30px}
 .title-group{display:flex;align-items:center;flex:1;justify-content:center;gap:16px}
 .magenta-double-line{flex:1;height:8px;border-top:3px solid #f0f;border-bottom:3px solid #f0f}
-.dos-main-title{color:#ff0;font-size:30px;font-weight:bold;letter-spacing:6px;text-shadow:2px 2px #000;white-space:nowrap;padding:0 10px}
+.dos-main-title{color:#ff0;font-size:32px;font-weight:bold;letter-spacing:6px;text-shadow:2px 2px #000;white-space:nowrap;padding:0 10px}
 .dos-stage{flex:1;position:relative;display:flex;justify-content:center;align-items:center;padding:8px 20px;overflow:hidden}
 .dos-footer{height:36px;background:#c0c0c0;border-top:2px solid #fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;flex-shrink:0;z-index:10}
 .key-button{background:#c0c0c0;border:2px solid;border-color:#fff #404040 #404040 #fff;font-weight:bold;height:24px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;color:#000080;cursor:pointer;font-family:Consolas,"Microsoft JhengHei",monospace;padding:0 12px;text-decoration:none}
@@ -86,6 +87,12 @@ html,body{overscroll-behavior:none;margin:0;background:#111;width:100vw;height:1
 
 @media(max-width:480px){.dos-screen{transform:scale(.4)}}
 @media(min-width:481px)and(max-width:768px){.dos-screen{transform:scale(.6)}}
+
+/* Accessibility & CSS polish (P0/P2) */
+:focus-visible{outline:3px dashed #ff0!important;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.dos-main-title{margin:0}
+.tut-content,.tut-content *{user-select:text;-webkit-user-select:text}
 </style>
 </head>
 <body>
@@ -100,7 +107,14 @@ html,body{overscroll-behavior:none;margin:0;background:#111;width:100vw;height:1
   </div>
 
   <div class="dos-stage">
-    <div class="sub-window" id="mainWin"></div>
+    <div class="sub-window" id="mainWin" role="main">
+<noscript><p style="color:#fff;padding:12px">JavaScript 已停用，以下為教學目錄摘要；啟用 JavaScript 後可閱讀完整教學。</p></noscript>
+<div class="tut-content" style="user-select:text">
+<h1 style="color:#ff5;font-size:20px">倉頡入門與拆字指南</h1>
+<p>本教學介紹倉頡輸入法廿四字根（日月金木水火土、竹戈十大中一弓、人心手口尸廿山女田卜）、取碼五原則（由上而下、由左至右、由外而內、連體字首次三尾四、字身至多三碼），以及合體字、連體字與香港用語字的拆字方法。</p>
+<p>目錄：引言、廿四字根逐個講解、取碼原則、拆字實例、總結。啟用 JavaScript 後可按字根卡逐頁閱讀。</p>
+</div>
+</div>
   </div>
 
   <!-- 底部控制列：隱藏 Enter 按鈕但保留鍵盤 Enter 功能；Esc 原位為索引/返回主選單；右半頁整合上一頁與下一頁 -->
@@ -166,11 +180,11 @@ function renderIndexHTML(){
     </div>
     <div class="idx-board">
       <div class="rad-grid cols-2">
-        <div class="rad-card intro-card" onclick="goPage(0)">
+        <div class="rad-card intro-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(0)">
           <span class="rk">[P.01]</span>
           <span class="rc">📘 引言：倉頡與香港字拆碼全書總覽</span>
         </div>
-        <div class="rad-card intro-card" onclick="goPage(25)">
+        <div class="rad-card intro-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(25)">
           <span class="rk">[P.26]</span>
           <span class="rc">🎓 總結：高頻部首首尾碼與香港字口袋卡</span>
         </div>
@@ -179,26 +193,26 @@ function renderIndexHTML(){
       <div class="cat-group">
         <div class="cat-header" style="color:#ff5"><span>▶ 哲理類字根（A ～ G 鍵）</span><span style="font-size:11px;color:#aaa">日月金木水火土</span></div>
         <div class="rad-grid">
-          <div class="rad-card" onclick="goPage(1)"><span class="rk">A</span><span class="rc">日</span><span class="rs">曰 門 ⺜</span></div>
-          <div class="rad-card" onclick="goPage(2)"><span class="rk">B</span><span class="rc">月</span><span class="rs">⺼ 冂 目貝豸</span></div>
-          <div class="rad-card" onclick="goPage(3)"><span class="rk">C</span><span class="rc">金</span><span class="rs">釒 八 丷</span></div>
-          <div class="rad-card" onclick="goPage(4)"><span class="rk">D</span><span class="rc">木</span><span class="rs">朩 寸 皮</span></div>
-          <div class="rad-card" onclick="goPage(5)"><span class="rk">E</span><span class="rc">水</span><span class="rs">氵 氺 又叉</span></div>
-          <div class="rad-card" onclick="goPage(6)"><span class="rk">F</span><span class="rc">火</span><span class="rs">灬 ⺌ 小</span></div>
-          <div class="rad-card" onclick="goPage(7)"><span class="rk">G</span><span class="rc">土</span><span class="rs">士 土旁</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(1)"><span class="rk">A</span><span class="rc">日</span><span class="rs">曰 門 ⺜</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(2)"><span class="rk">B</span><span class="rc">月</span><span class="rs">⺼ 冂 目貝豸</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(3)"><span class="rk">C</span><span class="rc">金</span><span class="rs">釒 八 丷</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(4)"><span class="rk">D</span><span class="rc">木</span><span class="rs">朩 寸 皮</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(5)"><span class="rk">E</span><span class="rc">水</span><span class="rs">氵 氺 又叉</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(6)"><span class="rk">F</span><span class="rc">火</span><span class="rs">灬 ⺌ 小</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(7)"><span class="rk">G</span><span class="rc">土</span><span class="rs">士 土旁</span></div>
         </div>
       </div>
 
       <div class="cat-group">
         <div class="cat-header" style="color:#5f5"><span>▶ 筆畫類字根（H ～ N 鍵）</span><span style="font-size:11px;color:#aaa">竹戈十大中一弓</span></div>
         <div class="rad-grid">
-          <div class="rad-card" onclick="goPage(8)"><span class="rk">H</span><span class="rc">竹</span><span class="rs">⺮ 丿 彡</span></div>
-          <div class="rad-card" onclick="goPage(9)"><span class="rk">I</span><span class="rc">戈</span><span class="rs">丶 广 厶</span></div>
-          <div class="rad-card" onclick="goPage(10)"><span class="rk">J</span><span class="rc">十</span><span class="rs">宀 十字</span></div>
-          <div class="rad-card" onclick="goPage(11)"><span class="rk">K</span><span class="rc">大</span><span class="rs">乂 ナ 疒</span></div>
-          <div class="rad-card" onclick="goPage(12)"><span class="rk">L</span><span class="rc">中</span><span class="rs">丨 川巾 衤</span></div>
-          <div class="rad-card" onclick="goPage(13)"><span class="rk">M</span><span class="rc">一</span><span class="rs">厂 工王 ㇀</span></div>
-          <div class="rad-card" onclick="goPage(14)"><span class="rk">N</span><span class="rc">弓</span><span class="rs">亅 乛 阝</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(8)"><span class="rk">H</span><span class="rc">竹</span><span class="rs">⺮ 丿 彡</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(9)"><span class="rk">I</span><span class="rc">戈</span><span class="rs">丶 广 厶</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(10)"><span class="rk">J</span><span class="rc">十</span><span class="rs">宀 十字</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(11)"><span class="rk">K</span><span class="rc">大</span><span class="rs">乂 ナ 疒</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(12)"><span class="rk">L</span><span class="rc">中</span><span class="rs">丨 川巾 衤</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(13)"><span class="rk">M</span><span class="rc">一</span><span class="rs">厂 工王 ㇀</span></div>
+          <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(14)"><span class="rk">N</span><span class="rc">弓</span><span class="rs">亅 乛 阝</span></div>
         </div>
       </div>
 
@@ -206,21 +220,21 @@ function renderIndexHTML(){
         <div class="cat-group">
           <div class="cat-header" style="color:#0ff"><span>▶ 人體類（O ～ R）</span><span style="font-size:11px;color:#aaa">人心手口</span></div>
           <div class="rad-grid cols-4">
-            <div class="rad-card" onclick="goPage(15)"><span class="rk">O</span><span class="rc">人</span><span class="rs">亻 𠆢 𠂉</span></div>
-            <div class="rad-card" onclick="goPage(16)"><span class="rk">P</span><span class="rc">心</span><span class="rs">忄 勹 匕</span></div>
-            <div class="rad-card" onclick="goPage(17)"><span class="rk">Q</span><span class="rc">手</span><span class="rs">扌 龶 牜</span></div>
-            <div class="rad-card" onclick="goPage(18)"><span class="rk">R</span><span class="rc">口</span><span class="rs">口 品 ⻊</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(15)"><span class="rk">O</span><span class="rc">人</span><span class="rs">亻 𠆢 𠂉</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(16)"><span class="rk">P</span><span class="rc">心</span><span class="rs">忄 勹 匕</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(17)"><span class="rk">Q</span><span class="rc">手</span><span class="rs">扌 龶 牜</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(18)"><span class="rk">R</span><span class="rc">口</span><span class="rs">口 品 ⻊</span></div>
           </div>
         </div>
         <div class="cat-group">
           <div class="cat-header" style="color:#fa5"><span>▶ 字形類（S ～ Y）</span><span style="font-size:11px;color:#aaa">尸廿山女田卜</span></div>
           <div class="rad-grid cols-6">
-            <div class="rad-card" onclick="goPage(19)"><span class="rk">S</span><span class="rc">尸</span><span class="rs">匚 彐 卩馬</span></div>
-            <div class="rad-card" onclick="goPage(20)"><span class="rk">T</span><span class="rc">廿</span><span class="rs">艹 䒑 皿廾</span></div>
-            <div class="rad-card" onclick="goPage(21)"><span class="rk">U</span><span class="rc">山</span><span class="rs">凵 乚 屮</span></div>
-            <div class="rad-card" onclick="goPage(22)"><span class="rk">V</span><span class="rc">女</span><span class="rs">ㄑ 糹 ㇂</span></div>
-            <div class="rad-card" onclick="goPage(23)"><span class="rk">W</span><span class="rc">田</span><span class="rs">囗 罒 母</span></div>
-            <div class="rad-card" onclick="goPage(24)"><span class="rk">Y</span><span class="rc">卜</span><span class="rs">亠 辶 言</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(19)"><span class="rk">S</span><span class="rc">尸</span><span class="rs">匚 彐 卩馬</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(20)"><span class="rk">T</span><span class="rc">廿</span><span class="rs">艹 䒑 皿廾</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(21)"><span class="rk">U</span><span class="rc">山</span><span class="rs">凵 乚 屮</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(22)"><span class="rk">V</span><span class="rc">女</span><span class="rs">ㄑ 糹 ㇂</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(23)"><span class="rk">W</span><span class="rc">田</span><span class="rs">囗 罒 母</span></div>
+            <div class="rad-card" role="button" tabindex="0" data-a11y-btn onclick="goPage(24)"><span class="rk">Y</span><span class="rc">卜</span><span class="rs">亠 辶 言</span></div>
           </div>
         </div>
       </div>
@@ -550,6 +564,13 @@ scaleScreen();
 const initHash = location.hash.replace("#","").toUpperCase();
 const hashIdx = PAGES.findIndex(p => (p.key || p.rad) === initHash);
 goPage(hashIdx !== -1 ? hashIdx : -1);
+</script>
+<script>
+document.addEventListener("keydown",function(e){
+  if(e.key!=="Enter"&&e.key!==" ")return;
+  var t=e.target&&e.target.closest?e.target.closest("[data-a11y-btn]"):null;
+  if(t){e.preventDefault();e.stopPropagation();t.click();}
+},true);
 </script>
 </body>
 </html>
