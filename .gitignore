@@ -1,0 +1,14 @@
+# Local test scratch (keep the directory itself)
+temp/*
+!temp/.gitkeep
+
+# Build outputs
+node_modules/
+app/
+platforms/
+plugins/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
