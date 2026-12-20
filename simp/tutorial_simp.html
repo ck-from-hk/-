@@ -238,10 +238,10 @@ const PAGES = [
     examples:[
       ["基本形 月","#ff5","朋","BB",`左字首「<b class="tr">月</b>」取月 (<i class="ky">B</i>)，右字身「<b class="tr">月</b>」亦取月 (<i class="ky">B</i>)，連為：月月 (<i class="cd">BB</i>)。`],
       ["輔助形 ⺼",C1,"胜","BHQM",`左肉月旁「<b style="color:${C1}">⺼</b>」取月 (<i class="ky">B</i>)，右「生」拆為竹手一 (<i class="cd">HQM</i>)，組為：月竹手一 (<i class="cd">BHQM</i>)。`],
-      ["輔助形 ⺼",C1,"脑","BVVW",`左肉月旁「<b style="color:${C1}">⺼</b>」取月 (<i class="ky">B</i>)，右上三拐取女 (<i class="ky">V</i>)，右下框取女田 (<i class="cd">VW</i>)，組為：月女女田 (<i class="cd">BVVW</i>)。`],
+      ["輔助形 ⺼",C1,"脑","BYUK",`左肉月旁「<b style="color:${C1}">⺼</b>」取月 (<i class="ky">B</i>)，右字身拆為卜山大 (<i class="cd">YUK</i>)，組為：月卜山大 (<i class="cd">BYUK</i>)。`],
       ["輔助形 冖",C3,"军","BKQ",`上秃寶蓋「<b style="color:${C3}">冖</b>」取月 (<i class="ky">B</i>)，下簡體「车」拆為大手 (<i class="cd">KQ</i>)，組為：月大手 (<i class="cd">BKQ</i>)。`]
     ],
-    adv:`• <b style="color:${C2}">簡體「见」拆碼提示</b>：簡體「<b style="color:${C2}">见</b>」上框為下開口「<b style="color:${C2}">冂</b>」取月 (<i class="ky">B</i>)，共三碼（<i class="cd">BLU</i> / <i class="cd">BHU</i>），不同於繁體「見」之四碼 BUHU。<br>• <b style="color:${C3}">屋頂有無點區分</b>：無點的「<b style="color:${C3}">冖</b>（秃寶蓋，如：军 <i class="cd">BKQ</i>、写 <i class="cd">BYSM</i>）」取月 (<i class="ky">B</i>)；有頂點的「<b>宀</b>（寶蓋頭，如：实 <i class="cd">JYK</i>）」則取十 (<i class="ky">J</i>)。`,
+    adv:`• <b style="color:${C2}">簡體「见」拆碼提示</b>：簡體「<b style="color:${C2}">见</b>」上框為下開口「<b style="color:${C2}">冂</b>」取月 (<i class="ky">B</i>)，主碼三碼（<i class="cd">BLU</i>），不同於繁體「見」之四碼 BUHU。<br>• <b style="color:${C3}">屋頂有無點區分</b>：無點的「<b style="color:${C3}">冖</b>（秃寶蓋，如：军 <i class="cd">BKQ</i>、写 <i class="cd">BYSM</i>）」取月 (<i class="ky">B</i>)；有頂點的「<b>宀</b>（寶蓋頭，如：实 <i class="cd">JYK</i>）」則取十 (<i class="ky">J</i>)。`,
     rhyme:"押韻：開／來／來，粵音 -oi 平聲",
     poem:`<b style="color:${C1}">肉旁</b><b style="color:${C2}">同框</b><i class="tr">月</i>字開，下空三面入 <i class="ky">B</i> 來。　<i class="tr">月</i><i class="cd">竹手一</i>能得「<b style="color:${C1}">胜</b>」，<i class="tr">月</i><i class="cd">卜山大</i>「<b style="color:${C1}">脑</b>」就來。`
   },
@@ -250,19 +250,19 @@ const PAGES = [
     aux:[
       {g:"八", c:C1, title:"八字底", desc:"左撇右捺底腳（如：兴、只、共、兵）"},
       {g:"丷", c:C2, title:"倒八頭", desc:"左點右撇頂部（如：单、弟、曾）"},
-      {g:"钅", c:C3, title:"簡體金旁", desc:"拆 OP（普遍容錯 C，如：钟、针）"}
+      {g:"钅", c:C3, title:"簡體金旁", desc:"主碼取 C（容錯 OP，如：钟、针）"}
     ],
     slogan:`<span style="color:${C1};font-weight:bold">八字</span><span style="color:${C2};font-weight:bold">雙點</span>金相連，<b style="color:${C1}">只共兵</b>分守底邊（<i class="ky">C</i>）。`,
     rules:[
       `<b>基本形獨立成字：</b>鍵面字「<b class="tr">金</b>」獨立出現時，只取一碼 <i class="ky">C</i>。`,
       `<b><span style="color:${C1}">八</span>（正八底）與 <span style="color:${C2}">丷</span>（倒八頭）：</b>分離的左撇右捺「<b style="color:${C1}">八</b>」（如「<b style="color:${C1}">只、共、兵</b>、兴」底部）與左點右撇「<b style="color:${C2}">丷</b>」（如「单」、「弟」頂部），一律取金 (<i class="ky">C</i>)。`,
-      `<b><span style="color:${C3}">钅</span>（簡體金字旁）：</b>依筆形拆為人手 (<i class="cd">OP</i>) <span style="font-size:11.5px;color:#aaa">（附注：因碼表習慣不同，此偏旁普遍容錯一碼 <i class="ky">C</i>）</span>。`
+      `<b><span style="color:${C3}">钅</span>（簡體金字旁）：</b>主碼直取部首金 (<i class="ky">C</i>) <span style="font-size:11.5px;color:#aaa">（附注：容錯兼收人手 <i class="cd">OP</i> 拆法）</span>。`
     ],
     examples:[
       ["基本形 金","#ff5","釜","CKMGC",`上方「父」拆為金大 (<i class="cd">CK</i>)，下方「<b class="tr">金</b>」拆為一土金 (<i class="cd">MGC</i>)，組為 <i class="cd">CKMGC</i>。`],
       ["輔助形 八",C1,"兴","FMC",`上半三點加一橫取火一 (<i class="cd">FM</i>)，下半八字底「<b style="color:${C1}">八</b>」取金 (<i class="ky">C</i>)，組為：火一金 (<i class="cd">FMC</i>)。`],
       ["輔助形 丷",C2,"单","CWJ",`頂部倒八點「<b style="color:${C2}">丷</b>」取金 (<i class="ky">C</i>)，中「田」取 (<i class="ky">W</i>)，底「十」取 (<i class="ky">J</i>)，組為：金田十 (<i class="cd">CWJ</i>)。`],
-      ["輔助形 钅",C3,"钟","OPL / CL",`左簡體「<b style="color:${C3}">钅</b>」拆為人手 (<i class="cd">OP</i>)（容錯 <i class="ky">C</i>），右「中」取 (<i class="ky">L</i>)，連為：人手中 (<i class="cd">OPL</i> / <i class="cd">CL</i>)。`]
+      ["輔助形 钅",C3,"钟","CL",`左簡體「<b style="color:${C3}">钅</b>」取金 (<i class="ky">C</i>)（容錯人手 <i class="cd">OP</i>），右「中」取 (<i class="ky">L</i>)，連為：金中 (<i class="cd">CL</i>)。`]
     ],
     adv:`• <b style="color:${C1}">「八」與「人」字形辨析</b>：兩筆<b>不相交</b>的撇捺「<b style="color:${C1}">八</b>」或「<b style="color:${C2}">丷</b>」取金 (<i class="ky">C</i>)；兩筆<b>頂端相連</b>的撇捺「<b>人 / 𠆢</b>」則取人 (<i class="ky">O</i>)。<br>• <b style="color:${C2}">倒八加一橫</b>：若「<b style="color:${C2}">丷</b>」下方緊連一橫成「<b>䒑</b>（羊字頭，如：前、关）」，則整體改歸入廿 (<i class="ky">T</i>)。`,
     rhyme:"押韻：連／邊／前，粵音 -in 平聲",
@@ -305,11 +305,11 @@ const PAGES = [
     ],
     examples:[
       ["基本形 水","#ff5","永","INE",`頂部單點取戈 (<i class="ky">I</i>)，中折取弓 (<i class="ky">N</i>)，下部「<b class="tr">水</b>」取水 (<i class="ky">E</i>)，組為：戈弓水 (<i class="cd">INE</i>)。`],
-      ["輔助形 氵",C1,"汉","ENK / EE",`左字首三點水「<b style="color:${C1}">氵</b>」取水 (<i class="ky">E</i>)，右字身「又」拆為弓大 (<i class="cd">NK</i>)，組為：水弓大 (<i class="cd">ENK</i>)。`],
+      ["輔助形 氵",C1,"汉","EE",`左字首三點水「<b style="color:${C1}">氵</b>」取水 (<i class="ky">E</i>)，右字身「又」亦取水 (<i class="ky">E</i>)，組為：水水 (<i class="cd">EE</i>)。`],
       ["輔助形 氺",C2,"泰","QKE",`上春字頭取手 (<i class="ky">Q</i>)，中撇捺取大 (<i class="ky">K</i>)，底水字底「<b style="color:${C2}">氺</b>」取水 (<i class="ky">E</i>)，為：手大水 (<i class="cd">QKE</i>)。`],
       ["輔助形 又",C3,"欢","ENO",`左簡化叉形「<b style="color:${C3}">又</b>」取水 (<i class="ky">E</i>)，右「欠」拆為弓人 (<i class="cd">NO</i>)，拼為：水弓人 (<i class="cd">ENO</i>)。`]
     ],
-    adv:`• <b style="color:${C1}">點數與位置辨析</b>：「<b style="color:${C1}">氵</b>（三點水）」取水 (<i class="ky">E</i>)；兩點「<b>冫</b>（兩點水，如：冰、冷）」首碼改取戈/卜 (<i class="ky">I/Y</i>)。底部「<b style="color:${C2}">氺</b>（水字底）」若右側多一點成「<b>㣺</b>（如：恭 <i class="cd">TCP</i>）」，則改取心 (<i class="ky">P</i>)。<br>• <b style="color:${C3}">「又」字位置口訣</b>：「<b style="color:${C3}">又</b>」在<b>左邊</b>作簡化偏旁（欢、戏、邓）取水 (<i class="ky">E</i>)；在<b>右邊</b>則拆弓大 (<i class="cd">NK</i>)。`,
+    adv:`• <b style="color:${C1}">點數與位置辨析</b>：「<b style="color:${C1}">氵</b>（三點水）」取水 (<i class="ky">E</i>)；兩點「<b>冫</b>（兩點水，如：冰、冷）」首碼改取戈/卜 (<i class="ky">I/Y</i>)。底部「<b style="color:${C2}">氺</b>（水字底）」若右側多一點成「<b>㣺</b>（如：恭 <i class="cd">TCP</i>）」，則改取心 (<i class="ky">P</i>)。<br>• <b style="color:${C3}">「又」字位置口訣</b>：「<b style="color:${C3}">又</b>」在<b>左邊</b>作簡化偏旁（欢、戏、邓）取水 (<i class="ky">E</i>)；在<b>右邊</b>如「汉、树」亦取水 (<i class="ky">E</i>)。`,
     rhyme:"押韻：流／頭／流，粵音 -au 平聲",
     poem:`<b style="color:${C1}">江河湖海</b><i class="tr">水</i>長流，<b style="color:${C1}">三點水旁</b> <i class="ky">E</i> 鍵頭。　<i class="tr">水</i><i class="cd">戈</i>「<b style="color:${C3}">叉</b>」兮<i class="cd">一</i><i class="tr">水</i>「<b style="color:${C2}">汞</b>」，<i class="cd">十</i><i class="tr">水</i>「<b class="tr">支</b>」<i class="tr">水</i><i class="cd">一</i>「<b style="color:${C1}">江</b>」流。`
   },
@@ -328,7 +328,7 @@ const PAGES = [
     ],
     examples:[
       ["基本形 火","#ff5","灯","FMN",`左字首「<b class="tr">火</b>」取火 (<i class="ky">F</i>)，右字身「丁」拆為一弓 (<i class="cd">MN</i>)，組為：火一弓 (<i class="cd">FMN</i>)。`],
-      ["基本形 火","#ff5","烧","FGGU",`左字首「<b class="tr">火</b>」取火 (<i class="ky">F</i>)，右字身「尧」拆為土土山 (<i class="cd">GGU</i>)，組為：火土土山 (<i class="cd">FGGU</i>)。`],
+      ["基本形 火","#ff5","烧","FJPU",`左字首「<b class="tr">火</b>」取火 (<i class="ky">F</i>)，右字身「尧」拆為十心山 (<i class="cd">JPU</i>)，組為：火十心山 (<i class="cd">FJPU</i>)。`],
       ["輔助形 灬",C1,"点","YRF",`上字首「占」拆為卜口 (<i class="cd">YR</i>)，下字身四點底「<b style="color:${C1}">灬</b>」取火 (<i class="ky">F</i>)，結為：卜口火 (<i class="cd">YRF</i>)。`],
       ["輔助形 ⺌",C2,"当","FSM",`上字首小字頭「<b style="color:${C2}">⺌</b>」取火 (<i class="ky">F</i>)，下字身「彐」拆為尸一 (<i class="cd">SM</i>)，連為：火尸一 (<i class="cd">FSM</i>)。`]
     ],
@@ -371,8 +371,8 @@ const PAGES = [
       `<b><span style="color:${C3}">彡</span>（三撇飾筆）：</b>字側或字底的三條斜撇「<b style="color:${C3}">彡</b>」（如「彩」、「须」、「影」右旁），固定取 <i class="ky">H</i>。`
     ],
     examples:[
-      ["輔助形 ⺮",C1,"简","HANA",`上部竹字頭「<b style="color:${C1}">⺮</b>」取竹 (<i class="ky">H</i>)，下部「间」外门 (<i class="cd">AN</i>) 內日 (<i class="ky">A</i>)，組為：竹日弓日 (<i class="cd">HANA</i>)。`],
-      ["輔助形 ⺮",C1,"签","HOMO",`上部竹字頭「<b style="color:${C1}">⺮</b>」取竹 (<i class="ky">H</i>)，下部「佥」拆為人一口人 (<i class="cd">OMRO</i>，取首尾 <i class="cd">OMO</i>)，組為：竹人一人 (<i class="cd">HOMO</i>)。`],
+      ["輔助形 ⺮",C1,"简","HISA",`上部竹字頭「<b style="color:${C1}">⺮</b>」取竹 (<i class="ky">H</i>)，下部「间」拆為戈尸日 (<i class="cd">ISA</i>)，組為：竹戈尸日 (<i class="cd">HISA</i>)。`],
+      ["輔助形 ⺮",C1,"签","HOMM",`上部竹字頭「<b style="color:${C1}">⺮</b>」取竹 (<i class="ky">H</i>)，下部「佥」拆為人一一 (<i class="cd">OMM</i>)，組為：竹人一一 (<i class="cd">HOMM</i>)。`],
       ["輔助形 丿",C2,"丢","HGI",`頂部獨立斜撇「<b style="color:${C2}">丿</b>」取竹 (<i class="ky">H</i>)，中間取土 (<i class="ky">G</i>)，底部「厶」取戈 (<i class="ky">I</i>)，結為：竹土戈 (<i class="cd">HGI</i>)。`],
       ["輔助形 彡",C3,"须","HHMBO",`左側三撇「<b style="color:${C3}">彡</b>」取竹竹 (<i class="cd">HH</i>)，右側「页」拆為一月人 (<i class="cd">MBO</i>)，連為 <i class="cd">HHMBO</i>。`]
     ],
@@ -396,10 +396,10 @@ const PAGES = [
     examples:[
       ["基本形 戈","#ff5","划","ILN",`左字首「<b class="tr">戈</b>」取戈 (<i class="ky">I</i>)，右字身立刀旁「刂」拆為中弓 (<i class="cd">LN</i>)，組為：戈中弓 (<i class="cd">ILN</i>)。`],
       ["輔助形 丶",C1,"义","IK",`上方獨立單點「<b style="color:${C1}">丶</b>」取戈 (<i class="ky">I</i>)，下方交叉「乂」取大 (<i class="ky">K</i>)，連為：戈大 (<i class="cd">IK</i>)。`],
-      ["輔助形 广",C2,"应","IRP",`外圍廣字頭「<b style="color:${C2}">广</b>」取戈 (<i class="ky">I</i>)，中「口」(<i class="ky">R</i>)，底「心」(<i class="ky">P</i>)，組為：戈口心 (<i class="cd">IRP</i>)。`],
+      ["輔助形 广",C2,"应","IFM",`外圍廣字頭「<b style="color:${C2}">广</b>」取戈 (<i class="ky">I</i>)，中兩點取火 (<i class="ky">F</i>)，底橫取一 (<i class="ky">M</i>)，組為：戈火一 (<i class="cd">IFM</i>)。`],
       ["輔助形 厶",C3,"云","MMI",`上方「二」取一一 (<i class="cd">MM</i>)，下方私字底「<b style="color:${C3}">厶</b>」取戈 (<i class="ky">I</i>)，歸為：一一戈 (<i class="cd">MMI</i>)。`]
     ],
-    adv:`• <b style="color:${C1}">簡體言字旁（讠）勘誤重點</b>：簡體「讠」上點「<b style="color:${C1}">丶</b>」取戈 (<i class="ky">I</i>)、下折提取女 (<i class="ky">V</i>)，固定拆為 <i class="cd">IV</i>（如「<b>话</b>」拆為 <i class="cd">IVHJR</i>、「<b>计</b>」拆為 <i class="cd">IVJ</i>）。<br>• <b style="color:${C2}">「广」與「厂」區分</b>：有頂點的「<b style="color:${C2}">广</b>（廣字頭）」取戈 (<i class="ky">I</i>)；無點的「<b>厂</b>（廠字框）」取一 (<i class="ky">M</i>)。`,
+    adv:`• <b style="color:${C1}">簡體言字旁（讠）勘誤重點</b>：簡體「讠」上點「<b style="color:${C1}">丶</b>」取戈 (<i class="ky">I</i>)、下橫折提取弓 (<i class="ky">N</i>)，固定拆為 <i class="cd">IN</i>（如「<b>话</b>」拆為 <i class="cd">INHJR</i>、「<b>计</b>」拆為 <i class="cd">INJ</i>）。<br>• <b style="color:${C2}">「广」與「厂」區分</b>：有頂點的「<b style="color:${C2}">广</b>（廣字頭）」取戈 (<i class="ky">I</i>)；無點的「<b>厂</b>（廠字框）」取一 (<i class="ky">M</i>)。`,
     rhyme:"押韻：連／邊／前，粵音 -in 平聲",
     poem:`<b style="color:${C1}">單點</b><b style="color:${C2}">廣頭</b><i class="tr">戈</i>相連，<b style="color:${C3}">私底三角</b>守下邊。　<i class="tr">戈</i><i class="cd">卜口</i>「<b style="color:${C2}">店</b>」<i class="cd">土</i><i class="tr">戈</i>「<b style="color:${C3}">去</b>」，<i class="cd">一土</i><i class="tr">戈</i>歸「<b style="color:${C1}">玉</b>」在前。`
   },
@@ -418,12 +418,12 @@ const PAGES = [
     examples:[
       ["基本形 十","#ff5","古","JR",`上字首「<b class="tr">十</b>」取十 (<i class="ky">J</i>)，下字身「口」取口 (<i class="ky">R</i>)，連為：十口 (<i class="cd">JR</i>)。`],
       ["輔助形 宀",C1,"实","JYK",`上寶蓋頭「<b style="color:${C1}">宀</b>」取十 (<i class="ky">J</i>)，下簡體「头」拆為卜大 (<i class="cd">YK</i>)，連為：十卜大 (<i class="cd">JYK</i>)。`],
-      ["輔助形 宀",C1,"宽","JTBI",`上寶蓋頭「<b style="color:${C1}">宀</b>」取十 (<i class="ky">J</i>)，中「艹」取廿 (<i class="ky">T</i>)，下「见」取首尾月戈 (<i class="cd">BI</i>)，組為：十廿月戈 (<i class="cd">JTBI</i>)。`],
+      ["輔助形 宀",C1,"宽","JTBU",`上寶蓋頭「<b style="color:${C1}">宀</b>」取十 (<i class="ky">J</i>)，中「艹」取廿 (<i class="ky">T</i>)，下「见」取月山 (<i class="cd">BU</i>)，組為：十廿月山 (<i class="cd">JTBU</i>)。`],
       ["輔助形 十字",C2,"支","JE",`上字首「<b style="color:${C2}">十</b>」取十 (<i class="ky">J</i>)，下字身「又」取水 (<i class="ky">E</i>)（容錯 <i class="cd">JZE</i>），組為：十水 (<i class="cd">JE</i>)。`]
     ],
     adv:`• <b style="color:${C1}">三種屋頂蓋頭總整理</b>：頂部有單點且兩側短垂的「<b style="color:${C1}">宀</b>（寶蓋頭，如：实、宽）」取十 (<i class="ky">J</i>)；頂部無點的「<b>冖</b>（秃寶蓋，如：写、军）」取月 (<i class="ky">B</i>)；穴字頭「<b>穴</b>（如：空 <i class="cd">JCM</i>）」拆為十金 (<i class="cd">JC</i>)。<br>• <b style="color:${C2}">「十」與「土/士」區分</b>：只有一橫一豎為十 (<i class="ky">J</i>)；底下多一橫封底則為土 (<i class="ky">G</i>)。`,
     rhyme:"押韻：橫／間／山，粵音 -aan 平聲",
-    poem:`一豎穿過一長橫，<b style="color:${C1}">寶蓋屋頂</b><i class="tr">十</i>字間。　<i class="tr">十</i><i class="cd">田</i><i class="tr">十</i>「<b style="color:${C2}">車</b>」<i class="tr">十</i><i class="cd">口</i>「<b class="tr">古</b>」，<i class="tr">十</i><i class="cd">一卜人</i>「<b style="color:${C1}">定</b>」軍山。`
+    poem:`一豎穿過一長橫，<b style="color:${C1}">寶蓋屋頂</b><i class="tr">十</i>字間。　<i class="cd">大手</i>連「<b style="color:${C2}">车</b>」<i class="tr">十</i><i class="cd">口</i>「<b class="tr">古</b>」，<i class="tr">十</i><i class="cd">一卜人</i>「<b style="color:${C1}">定</b>」軍山。`
   },
   {
     key:"K", rad:"大", en:"Big", cat:"第 12 / 26 頁：筆畫類字根",
@@ -440,11 +440,11 @@ const PAGES = [
     ],
     examples:[
       ["基本形 大","#ff5","夸","KMMS",`上字首「<b class="tr">大</b>」取大 (<i class="ky">K</i>)，下字身「亏」拆為一一尸 (<i class="cd">MMS</i>)，組為：大一一尸 (<i class="cd">KMMS</i>)。`],
-      ["輔助形 乂",C1,"独","KHLI",`左反犬旁「犭」拆為大竹 (<i class="cd">KH</i>)，右「虫」拆為中戈 (<i class="cd">LI</i>)，連為：大竹中戈 (<i class="cd">KHLI</i>)。`],
+      ["輔助形 乂",C1,"独","KHLMI",`左反犬旁「犭」拆為大竹 (<i class="cd">KH</i>)，右「虫」拆為中一戈 (<i class="cd">LMI</i>)，連為：大竹中一戈 (<i class="cd">KHLMI</i>)。`],
       ["輔助形 ナ",C2,"左 / 有","KM / KB",`左上橫撇「<b style="color:${C2}">ナ</b>」取大 (<i class="ky">K</i>)，下接「工」(<i class="ky">M</i>) 為 <i class="cd">KM</i>（左）；下接「月」(<i class="ky">B</i>) 為 <i class="cd">KB</i>（有）。`],
       ["輔助形 疒",C3,"疗","KNN",`外框病字頭「<b style="color:${C3}">疒</b>」取大 (<i class="ky">K</i>)，內部「了」拆為弓弓 (<i class="cd">NN</i>)，現為：大弓弓 (<i class="cd">KNN</i>)。`]
     ],
-    adv:`• <b style="color:${C1}">「犭」（反犬旁）對應</b>：如「<b style="color:${C1}">独</b>」拆為大竹中戈 (<i class="cd">KHLI</i>)、「<b>狂</b>」拆為大竹一土 (<i class="cd">KHMG</i>)，左側反犬旁彎鉤與撇相交視同「<b style="color:${C1}">乂</b>」加撇，固定拆為大竹 (<i class="cd">KH</i>)。<br>• <b style="color:${C2}">簡體「车」旁</b>：簡體「<b>车</b>」首筆為橫撇折「<b style="color:${C2}">ナ</b>」變體，拆為大手 (<i class="cd">KQ</i>)。`,
+    adv:`• <b style="color:${C1}">「犭」（反犬旁）對應</b>：如「<b style="color:${C1}">独</b>」拆為大竹中一戈 (<i class="cd">KHLMI</i>)、「<b>狂</b>」拆為大竹一土 (<i class="cd">KHMG</i>)，左側反犬旁彎鉤與撇相交視同「<b style="color:${C1}">乂</b>」加撇，固定拆為大竹 (<i class="cd">KH</i>)。<br>• <b style="color:${C2}">簡體「车」旁</b>：簡體「<b>车</b>」首筆為橫撇折「<b style="color:${C2}">ナ</b>」變體，拆為大手 (<i class="cd">KQ</i>)。`,
     rhyme:"押韻：排／懷／猜，粵音 -aai 平聲",
     poem:`<b style="color:${C1}">撇捺交叉</b><b style="color:${C3}">病字</b>排，<b style="color:${C2}">橫撇在左</b><i class="tr">大</i>入懷。　<i class="tr">大</i><i class="cd">弓人</i>「<b style="color:${C3}">疚</b>」<i class="tr">大</i><i class="cd">戈</i>「<b class="tr">太</b>」，<i class="tr">大</i><i class="cd">竹手一月</i>是「<b style="color:${C1}">猜</b>」。`
   },
@@ -453,21 +453,21 @@ const PAGES = [
     aux:[
       {g:"丨", c:C1, title:"獨立直豎", desc:"垂直單豎筆（如：师、临、旧）"},
       {g:"巾", c:C2, title:"巾川主幹", desc:"直豎穿中結構（如：帅、州、布）"},
-      {g:"门", c:C3, title:"簡體門框", desc:"拆 LS（普遍容錯 ILS，如：问、间）"}
+      {g:"门", c:C3, title:"簡體門框", desc:"獨用 LS、作外框 IS（如：问、间）"}
     ],
     slogan:`<span style="color:${C1};font-weight:bold">直豎穿心</span>上下通，<span style="color:${C2};font-weight:bold">川巾長筆</span>盡歸<i class="tr">中</i>（<i class="ky">L</i>）。`,
     rules:[
       `<b>基本形獨立成字：</b>鍵面字「<b class="tr">中</b>」獨立出現時，只取一碼 <i class="ky">L</i>（雙中「<b>串</b>」拆為中中 <i class="cd">LL</i>）。`,
       `<b><span style="color:${C1}">丨</span>（獨立直豎）與 <span style="color:${C2}">巾 / 川</span>：</b>單筆直豎「<b style="color:${C1}">丨</b>」（如「师」、「临」左豎）及「<b style="color:${C2}">巾、川</b>」筆畫，均取 <i class="ky">L</i>。`,
-      `<b><span style="color:${C3}">门</span>（簡體門字框）：</b>簡體「<b style="color:${C3}">门</b>」作外框時，省點取中尸 (<i class="cd">LS</i>) <span style="font-size:11.5px;color:#aaa">（附注：連頂點普遍容錯 <i class="cd">ILS</i>）</span>。`
+      `<b><span style="color:${C3}">门</span>（簡體門字框）：</b>簡體「<b style="color:${C3}">门</b>」作外框時取戈尸 (<i class="cd">IS</i>) <span style="font-size:11.5px;color:#aaa">（附注：獨用取中尸 <i class="cd">LS</i>）</span>。`
     ],
     examples:[
       ["基本形 中","#ff5","忠","LP",`上字首「<b class="tr">中</b>」取中 (<i class="ky">L</i>)，下字身「心」取心 (<i class="ky">P</i>)，連為：中心 (<i class="cd">LP</i>)。`],
       ["輔助形 丨",C1,"申","LWL",`上取中 (<i class="cd">L</i>)，中取田 (<i class="ky">W</i>) 下亦取中 (<i class="cd">L</i>，組為：中田中 (<i class="cd">LWL</i>)。`],
       ["輔助形 巾",C2,"帅","LLLB",`左雙豎取中中 (<i class="cd">LL</i>)，右「<b style="color:${C2}">巾</b>」拆為中月 (<i class="cd">LB</i>)，組為：中中中月 (<i class="cd">LLLB</i>)。`],
-      ["輔助形 门",C3,"问","LSR",`外圍簡體門框「<b style="color:${C3}">门</b>」取中尸 (<i class="cd">LS</i>)，內部「口」取口 (<i class="ky">R</i>)，組為：中尸口 (<i class="cd">LSR</i>)。`]
+      ["輔助形 门",C3,"问","ISDH",`外圍簡體門框「<b style="color:${C3}">门</b>」作外框取戈尸 (<i class="cd">IS</i>)，內部「口」拆為木竹 (<i class="cd">DH</i>)，組為：戈尸木竹 (<i class="cd">ISDH</i>)。`]
     ],
-    adv:`• <b style="color:${C1}">「衤」（衣字旁）首碼對應</b>：如「<b>衬</b>」拆為中木戈 (<i class="cd">LDI</i>)、「<b>补</b>」拆為中卜 (<i class="cd">LY</i>)，左側衣字旁首點與下豎視為相連直豎「<b style="color:${C1}">丨</b>」，首碼取中 (<i class="ky">L</i>)，務必與示字旁「<b>礻</b>（首碼取戈 <i class="ky">I</i>）」區分！<br>• <b style="color:${C3}">單字「门」拆碼</b>：「<b style="color:${C3}">门</b>」獨立成字時拆為中戈尸 (<i class="cd">LIS</i>)。`,
+    adv:`• <b style="color:${C1}">「衤」（衣字旁）首碼對應</b>：如「<b>衬</b>」拆為中木戈 (<i class="cd">LDI</i>)、「<b>补</b>」拆為中卜 (<i class="cd">LY</i>)，左側衣字旁首點與下豎視為相連直豎「<b style="color:${C1}">丨</b>」，首碼取中 (<i class="ky">L</i>)，務必與示字旁「<b>礻</b>（首碼取戈 <i class="ky">I</i>）」區分！<br>• <b style="color:${C3}">單字「门」拆碼</b>：「<b style="color:${C3}">门</b>」獨立成字時拆為中尸 (<i class="cd">LS</i>)。`,
     rhyme:"押韻：通／中／功，粵音 -ung 平聲",
     poem:`<b style="color:${C1}">直豎穿心</b>上下通，<b style="color:${C2}">川巾長筆</b>盡歸<i class="tr">中</i>。　<i class="tr">中中中</i><i class="cd">月</i>「<b style="color:${C2}">帅</b>」無敵，<i class="tr">中</i><i class="cd">木竹水</i>「<b style="color:${C1}">被</b>」有功。`
   },
@@ -490,7 +490,7 @@ const PAGES = [
       ["輔助形 厂",C1,"厅","MMN",`外圍廠字框「<b style="color:${C1}">厂</b>」取一 (<i class="ky">M</i>)，內部「丁」拆為一弓 (<i class="cd">MN</i>)，連為：一一弓 (<i class="cd">MMN</i>)。`],
       ["輔助形 工",C2,"江","EM",`左三點水取水 (<i class="ky">E</i>)，右字身「<b style="color:${C2}">工</b>」直接取一 (<i class="ky">M</i>)，連為：水一 (<i class="cd">EM</i>)。`]
     ],
-    adv:`• <b style="color:${C1}">「厂」與「广」對比</b>：頂部平滑無點的「<b style="color:${C1}">厂</b>（如：历 <i class="cd">MKS</i>、厅 <i class="cd">MMN</i>）」取一 (<i class="ky">M</i>)；頂部有一點的「<b>广</b>（如：庄 <i class="cd">IG</i>、应 <i class="cd">IRP</i>）」取戈 (<i class="ky">I</i>)。<br>• <b style="color:${C2}">「王」（斜玉旁）拆法</b>：左偏旁「<b>王</b>」（如：玩 <i class="cd">MGMMU</i>、环 <i class="cd">MGMF</i>）拆為一土 (<i class="cd">MG</i>)。`,
+    adv:`• <b style="color:${C1}">「厂」與「广」對比</b>：頂部平滑無點的「<b style="color:${C1}">厂</b>（如：历 <i class="cd">MKS</i>、厅 <i class="cd">MMN</i>）」取一 (<i class="ky">M</i>)；頂部有一點的「<b>广</b>（如：庄 <i class="cd">IG</i>、应 <i class="cd">IFM</i>）」取戈 (<i class="ky">I</i>)。<br>• <b style="color:${C2}">「王」（斜玉旁）拆法</b>：左偏旁「<b>王</b>」（如：玩 <i class="cd">MGMMU</i>、环 <i class="cd">MGMF</i>）拆為一土 (<i class="cd">MG</i>)。`,
     rhyme:"押韻：當／方／狂，粵音 -ong 平聲",
     poem:`<b style="color:${C3}">平橫</b><b style="color:${C1}">廠框</b><i class="tr">一</i>字當，無點崖邊守上方。　<i class="tr">一</i><i class="cd">土戈</i>「<b style="color:${C2}">玉</b>」<i class="tr">一</i><i class="cd">卜</i>「<b class="tr">下</b>」，<i class="cd">心</i><i class="tr">一一</i><i class="cd">口</i>「<b style="color:${C3}">悟</b>」輕狂。`
   },
@@ -498,24 +498,24 @@ const PAGES = [
     key:"N", rad:"弓", en:"Bow", cat:"第 15 / 26 頁：筆畫類字根",
     aux:[
       {g:"亅", c:C1, title:"豎鉤／乙鉤", desc:"帶鉤單筆（如：了、子、飞）"},
-      {g:"乛 フ", c:C2, title:"橫鉤橫撇", desc:"折彎起筆（如：买、马、又）"},
+      {g:"乛 フ", c:C2, title:"橫鉤橫撇", desc:"折彎起筆（如：乃、马、又）"},
       {g:"阝", c:C3, title:"雙耳旁", desc:"左阜右邑（拆 NL，如：阳、队）"}
     ],
     slogan:`<span style="color:${C1};font-weight:bold">豎鉤</span><span style="color:${C2};font-weight:bold">橫撇</span>折彎彎，<span style="color:${C3};font-weight:bold">雙耳刀旁</span>弓字間（<i class="ky">N</i>）。`,
     rules:[
       `<b>基本形獨立成字：</b>鍵面字「<b class="tr">弓</b>」獨立出現時，只取一碼 <i class="ky">N</i>（合體字如「<b>引</b>」拆為弓中 <i class="cd">NL</i>）。`,
-      `<b><span style="color:${C1}">亅</span>（豎鉤與乙鉤）及 <span style="color:${C2}">乛 / フ</span>（橫鉤與橫撇）：</b>凡帶彎曲轉折或鉤畫的單筆（如「了」、「买」、「马」起筆），一律歸入 <i class="ky">N</i>。`,
+      `<b><span style="color:${C1}">亅</span>（豎鉤與乙鉤）及 <span style="color:${C2}">乛 / フ</span>（橫鉤與橫撇）：</b>凡帶彎曲轉折或鉤畫的單筆（如「了」、「乃」、「马」起筆），一律歸入 <i class="ky">N</i>。`,
       `<b><span style="color:${C3}">阝</span>（左阜旁／右邑旁）：</b>無論位於左或右，「<b style="color:${C3}">阝</b>」固定拆為弓中 (<i class="cd">NL</i>)，首碼取弓 (<i class="ky">N</i>)。`
     ],
     examples:[
       ["基本形 弓","#ff5","引","NL",`左字首「<b class="tr">弓</b>」取弓 (<i class="ky">N</i>)，右字身直豎「丨」取中 (<i class="ky">L</i>)，連為：弓中 (<i class="cd">NL</i>)。`],
       ["輔助形 亅",C1,"了","NN",`上方橫撇折取弓 (<i class="ky">N</i>)，下方豎鉤「<b style="color:${C1}">亅</b>」亦取弓 (<i class="ky">N</i>)，疊為：弓弓 (<i class="cd">NN</i>)。`],
-      ["輔助形 乛/フ",C2,"马 / 买","NVSM / NYK",`「<b style="color:${C2}">马</b>」橫折起筆拆 <i class="cd">NVSM</i>；「<b style="color:${C2}">买</b>」橫鉤「<b style="color:${C2}">乛</b>」取弓 (<i class="ky">N</i>)，下接「头」(<i class="cd">YK</i>)，為 <i class="cd">NYK</i>。`],
+      ["輔助形 乛/フ",C2,"马 / 乃","NPM / NHS",`「<b style="color:${C2}">马</b>」拆弓心一 (<i class="cd">NPM</i>)；「<b style="color:${C2}">乃</b>」首筆橫折折撇取弓 (<i class="ky">N</i>)，下接竹尸 (<i class="cd">HS</i>)，為弓竹尸 (<i class="cd">NHS</i>)。`],
       ["輔助形 阝",C3,"阳 / 队","NLA / NLO",`左雙耳旁「<b style="color:${C3}">阝</b>」取弓中 (<i class="cd">NL</i>)，右接「日」(<i class="ky">A</i>) 為 <i class="cd">NLA</i>（阳）；接「人」(<i class="ky">O</i>) 為 <i class="cd">NLO</i>（队）。`]
     ],
     adv:`• <b style="color:${C2}">「廴」（建之旁）首碼對應</b>：如「<b>建</b>」(<i class="cd">NKLQ</i>)、「<b>延</b>」(<i class="cd">NKHYM</i>)，外圍「<b>廴</b>」首筆為橫折折撇，首碼取弓 (<i class="ky">N</i>)，務必與「<b>辶</b>（走之旁，首碼取卜 <i class="ky">Y</i>）」區分！<br>• <b style="color:${C3}">「阝」vs「卩」</b>：「<b style="color:${C3}">阝</b>（雙耳旁）」取弓中 (<i class="cd">NL</i>)；「<b>卩</b>（單耳刀，如：节 <i class="cd">TSL</i>）」首碼改取尸 (<i class="ky">S</i>)。`,
     rhyme:"押韻：彎／間／關，粵音 -aan 平聲",
-    poem:`<b style="color:${C1}">豎鉤</b><b style="color:${C2}">橫撇</b>折彎彎，<b style="color:${C3}">雙耳刀旁</b><i class="tr">弓</i>字間。　<i class="tr">弓</i><i class="cd">女尸一</i>是駿「<b style="color:${C2}"><b style="color:${C3}">马</b></b>」，<i class="tr">弓</i><i class="cd">卜大</i>連「<b style="color:${C2}">买</b>」過關。`
+    poem:`<b style="color:${C1}">豎鉤</b><b style="color:${C2}">橫撇</b>折彎彎，<b style="color:${C3}">雙耳刀旁</b><i class="tr">弓</i>字間。　<i class="tr">弓</i><i class="cd">心一</i>是駿「<b style="color:${C2}">马</b>」還，<i class="tr">弓</i><i class="cd">竹尸</i>連「<b style="color:${C2}">乃</b>」過關。`
   },
   {
     key:"O", rad:"人", en:"Man", cat:"第 16 / 26 頁：人體類字根",
@@ -532,13 +532,13 @@ const PAGES = [
     ],
     examples:[
       ["基本形 人","#ff5","众","OOO",`上「<b class="tr">人</b>」與下兩個「<b class="tr">人</b>」均取人 (<i class="ky">O</i>)，三疊為：人人人 (<i class="cd">OOO</i>)。`],
-      ["輔助形 亻",C1,"们","OLSN",`左單人旁「<b style="color:${C1}">亻</b>」取人 (<i class="ky">O</i>)，右字身「门」拆為中尸弓 (<i class="cd">LSN</i>)，連為：人中尸弓 (<i class="cd">OLSN</i>)。`],
+      ["輔助形 亻",C1,"们","OIS",`左單人旁「<b style="color:${C1}">亻</b>」取人 (<i class="ky">O</i>)，右字身「门」拆為戈尸 (<i class="cd">IS</i>)，連為：人戈尸 (<i class="cd">OIS</i>)。`],
       ["輔助形 亻",C1,"优","OIKU",`左單人旁「<b style="color:${C1}">亻</b>」取人 (<i class="ky">O</i>)，右字身「尤」拆為戈大山 (<i class="cd">IKU</i>)，組為：人戈大山 (<i class="cd">OIKU</i>)。`],
       ["輔助形 𠂉",C3,"气","OMN",`上方撇橫「<b style="color:${C3}">𠂉</b>」取人 (<i class="ky">O</i>)，中橫取一 (<i class="ky">M</i>)，底橫斜鉤取弓 (<i class="ky">N</i>)，為：人一弓 (<i class="cd">OMN</i>)。`]
     ],
     adv:`• <b style="color:${C3}">「攵 / 夂」（反文旁／折文旁）對應</b>：如「<b>放</b>」拆為卜尸人大 (<i class="cd">YSOK</i>)、「<b>复</b>」拆為人日竹水 (<i class="cd">OAHE</i>)，頂部撇橫「<b style="color:${C3}">𠂉</b>」首碼取人 (<i class="ky">O</i>)。<br>• <b style="color:${C1}">「亻」與「彳」區分</b>：單人旁「<b style="color:${C1}">亻</b>」取人 (<i class="ky">O</i>)；雙人旁「<b>彳</b>（如：行 <i class="cd">HOMMN</i>、很 <i class="cd">HOAV</i>）」多一頂撇，拆為竹人 (<i class="cd">HO</i>)。`,
     rhyme:"押韻：行／間／攀，粵音 -aan 平聲",
-    poem:`<b style="color:${C1}">單<i class="tr">人</i>側立</b>企成行，<b style="color:${C2}"><i class="tr">人</i>頭</b><b style="color:${C3}">臥<i class="tr">人</i></b>在此間。　<i class="tr">人</i><i class="cd">一口</i>「<b style="color:${C2}">合</b>」<i class="tr">人</i><i class="cd">戈</i>「<b style="color:${C1}">什</b>」，<i class="tr">人</i><i class="cd">一</i><i class="cd">山</i>「<b style="color:${C1}">岳</b>」奮力攀。`
+    poem:`<b style="color:${C1}">單<i class="tr">人</i>側立</b>企成行，<b style="color:${C2}"><i class="tr">人</i>頭</b><b style="color:${C3}">臥<i class="tr">人</i></b>在此間。　<i class="tr">人</i><i class="cd">一口</i>「<b style="color:${C2}">合</b>」<i class="tr">人</i><i class="cd">十</i>「<b style="color:${C1}">什</b>」，<i class="tr">人</i><i class="cd">一</i><i class="cd">山</i>「<b style="color:${C1}">岳</b>」奮力攀。`
   },
   {
     key:"P", rad:"心", en:"Heart", cat:"第 17 / 26 頁：人體類字根",
@@ -578,7 +578,7 @@ const PAGES = [
     ],
     examples:[
       ["基本形 手","#ff5","看","HQBU",`頂撇取竹 (<i class="ky">H</i>)，中部「<b class="tr">手</b>」取手 (<i class="ky">Q</i>)，下部「目」拆為月山 (<i class="cd">BU</i>)，組為：竹手月山 (<i class="cd">HQBU</i>)。`],
-      ["輔助形 扌",C1,"护","QIS",`左提手旁「<b style="color:${C1}">扌</b>」取手 (<i class="ky">Q</i>)，右字身「户」拆為戈尸 (<i class="cd">IS</i>)，連為：手戈尸 (<i class="cd">QIS</i>)。`],
+      ["輔助形 扌",C1,"护","QHS",`左提手旁「<b style="color:${C1}">扌</b>」取手 (<i class="ky">Q</i>)，右字身「户」拆為竹尸 (<i class="cd">HS</i>)，連為：手竹尸 (<i class="cd">QHS</i>)。`],
       ["輔助形 龶",C2,"夫 / 青","QO / QMB",`「<b style="color:${C2}">夫</b>」上三橫筆取手 (<i class="ky">Q</i>)、下人 (<i class="ky">O</i>) 為 <i class="cd">QO</i>；「<b style="color:${C2}">青</b>」上取手 (<i class="ky">Q</i>)、下月 (<i class="cd">MB</i>) 為 <i class="cd">QMB</i>。`],
       ["輔助形 𡗗",C3,"专","QNI",`上半簡化手變體「<b style="color:${C3}">𡗗</b>」取手 (<i class="ky">Q</i>)，下半折點取弓戈 (<i class="cd">NI</i>)（容錯 <i class="cd">QII</i>），結為：手弓戈 (<i class="cd">QNI</i>)。`]
     ],
@@ -591,7 +591,7 @@ const PAGES = [
     aux:[
       {g:"口", c:C1, title:"口字偏旁", desc:"左側嘴部偏旁（如：叶、响、吃）"},
       {g:"品", c:C2, title:"多口疊合", desc:"空心小方框組合（如：吕、品、器）"},
-      {g:"足", c:C3, title:"足旁首碼", desc:"上口下止（拆 RYO / RM，如：跑、路）"}
+      {g:"足", c:C3, title:"足旁首碼", desc:"上口下止（首碼取 R，如：跑、路）"}
     ],
     slogan:`<span style="color:${C1};font-weight:bold">四方空心</span>口字開，<span style="color:${C2};font-weight:bold">三口聚品</span>上高台（<i class="ky">R</i>）。`,
     rules:[
@@ -628,7 +628,7 @@ const PAGES = [
       ["輔助形 彐",C2,"寻","SMDI",`上部橫折「<b style="color:${C2}">彐</b>」拆為尸一 (<i class="cd">SM</i>)，下部「寸」拆為木戈 (<i class="cd">DI</i>)，組為：尸一木戈 (<i class="cd">SMDI</i>)。`],
       ["輔助形 卩",C3,"卫","SLM",`上方直角折「<b style="color:${C3}">卩</b>」連中豎取尸中 (<i class="cd">SL</i>)，底部長橫取一 (<i class="ky">M</i>)，組為：尸中一 (<i class="cd">SLM</i>)。`]
     ],
-    adv:`• <b style="color:${C1}">四種三面開口框方向總結</b>：<b>右開口「<span style="color:${C1}">匚</span>」</b>取尸 (<i class="ky">S</i>)；<b>左開口「<span style="color:${C2}">コ / 彐</span>」</b>取尸 (<i class="ky">S</i>)；<b>下開口「冂」</b>取月 (<i class="ky">B</i>)；<b>上開口「凵」</b>取山 (<i class="ky">U</i>)。<br>• <b style="color:${C3}">簡體門框「门」</b>：右半邊為直角橫折鉤，故「门」拆為中尸 (<i class="cd">LS</i>)。`,
+    adv:`• <b style="color:${C1}">四種三面開口框方向總結</b>：<b>右開口「<span style="color:${C1}">匚</span>」</b>取尸 (<i class="ky">S</i>)；<b>左開口「<span style="color:${C2}">コ / 彐</span>」</b>取尸 (<i class="ky">S</i>)；<b>下開口「冂」</b>取月 (<i class="ky">B</i>)；<b>上開口「凵」</b>取山 (<i class="ky">U</i>)。<br>• <b style="color:${C3}">簡體門框「门」</b>：獨用拆為中尸 (<i class="cd">LS</i>)，作外框取戈尸 (<i class="cd">IS</i>)。`,
     rhyme:"押韻：頭／收／求，粵音 -au 平聲",
     poem:`<b class="tr">屋宇</b><b style="color:${C1}">方框</b><i class="tr">尸</i>字頭，<b style="color:${C1}">巨臣匹匠</b>此鍵收。　<i class="tr">尸</i><i class="cd">戈一</i>「<b style="color:${C3}">习</b>」<i class="tr">尸</i><i class="cd">大</i>「<b class="tr">尹</b>」，<i class="tr">尸</i><i class="cd">一</i><i class="cd">一</i><i class="cd">戈</i>「<b style="color:${C1}">层</b>」层求。`
   },
@@ -646,12 +646,12 @@ const PAGES = [
       `<b><span style="color:${C2}">䒑</span>（羊字頭）與 <span style="color:${C3}">廾</span>（雙豎橫托）：</b>倒八加一橫的「<b style="color:${C2}">䒑</b>」（如「<b style="color:${C2}">前、羊</b>、首」上）及雙豎連橫「<b style="color:${C3}">廾</b>」（如「<b style="color:${C3}">共</b>」上、「弄」底），均取 <i class="ky">T</i>。`
     ],
     examples:[
-      ["輔助形 艹",C1,"艺","TNU",`上草字頭「<b style="color:${C1}">艹</b>」取廿 (<i class="ky">T</i>)，下「乙」拆為弓山 (<i class="cd">NU</i>)，組為：廿弓山 (<i class="cd">TNU</i>)。`],
+      ["輔助形 艹",C1,"艺","TN",`上草字頭「<b style="color:${C1}">艹</b>」取廿 (<i class="ky">T</i>)，下「乙」取弓 (<i class="ky">N</i>)，組為：廿弓 (<i class="cd">TN</i>)。`],
       ["輔助形 艹",C1,"节","TSL",`上草字頭「<b style="color:${C1}">艹</b>」取廿 (<i class="ky">T</i>)，下單耳刀「卩」拆為尸中 (<i class="cd">SL</i>)，連為：廿尸中 (<i class="cd">TSL</i>)。`],
       ["輔助形 䒑",C2,"前","TBLN",`頂部前字頭「<b style="color:${C2}">䒑</b>」取廿 (<i class="ky">T</i>)，左下「月」取 (<i class="ky">B</i>)，右「刂」拆為中弓 (<i class="cd">LN</i>)，為 <i class="cd">TBLN</i>。`],
       ["輔助形 廾",C3,"共","TC",`上部雙豎兩橫「<b style="color:${C3}">廾</b>」取廿 (<i class="ky">T</i>)，下部八字底取金 (<i class="ky">C</i>)，連為：廿金 (<i class="cd">TC</i>)。`]
     ],
-    adv:`• <b style="color:${C2}">「丷」與「䒑」連橫辨析</b>：若倒八兩點下方<b>緊連一橫</b>（如：<b style="color:${C2}">前</b> <i class="cd">TBLN</i>、关 <i class="cd">TK</i>、兰 <i class="cd">TMM</i>、差 <i class="cd">TQM</i>），整體視為「<b style="color:${C2}">䒑</b>」取廿 (<i class="ky">T</i>)；若兩點下方是田或口（如：单 <i class="cd">CWJ</i>、曾 <i class="cd">CWA</i>），則只取兩點為金 (<i class="ky">C</i>)。`,
+    adv:`• <b style="color:${C2}">「丷」與「䒑」連橫辨析</b>：若倒八兩點下方<b>緊連一橫</b>（如：<b style="color:${C2}">前</b> <i class="cd">TBLN</i>、兰 <i class="cd">TMM</i>、差 <i class="cd">TQM</i>），整體視為「<b style="color:${C2}">䒑</b>」取廿 (<i class="ky">T</i>)；若兩點下方是田或口（如：单 <i class="cd">CWJ</i>、曾 <i class="cd">CWA</i>），則只取兩點為金 (<i class="ky">C</i>)。`,
     rhyme:"押韻：栽／來／開，粵音 -oi 平聲",
     poem:`綠<b style="color:${C1}">草芳菲</b><i class="tr">廿</i>字栽，<b style="color:${C2}">羊頭</b><b style="color:${C3}">皿底並首</b>來。　<i class="tr">廿</i><i class="cd">人心</i>「<b style="color:${C1}">花</b>」<i class="tr">廿</i><i class="cd">金</i>「<b style="color:${C3}">共</b>」，<i class="tr">廿</i><i class="cd">土大</i>連「<b style="color:${C2}">美</b>」盛開。`
   },
@@ -670,13 +670,13 @@ const PAGES = [
     ],
     examples:[
       ["基本形 山","#ff5","岁","UNI",`上字首「<b class="tr">山</b>」取山 (<i class="ky">U</i>)，下字身「夕」拆為弓戈 (<i class="cd">NI</i>)，結為：山弓戈 (<i class="cd">UNI</i>)。`],
-      ["輔助形 凵",C1,"击","MJU",`上半兩橫一豎拆為一十 (<i class="cd">MJ</i>)（兼容 <i class="cd">QU</i>），底部上開口框「<b style="color:${C1}">凵</b>」取山 (<i class="ky">U</i>)，組為 <i class="cd">MJU</i>。`],
+      ["輔助形 凵",C1,"击","QU",`上半取手 (<i class="ky">Q</i>)，底部上開口框「<b style="color:${C1}">凵</b>」取山 (<i class="ky">U</i>)，組為：手山 (<i class="cd">QU</i>)。`],
       ["輔助形 乚",C2,"元","MMU",`上「二」取一一 (<i class="cd">MM</i>)，下「儿」省左撇取右下豎彎鉤「<b style="color:${C2}">乚</b>」為山 (<i class="ky">U</i>)，組為：一一山 (<i class="cd">MMU</i>)。`],
       ["輔助形 屮",C3,"出","UU",`上半「<b style="color:${C3}">屮</b>」取山 (<i class="ky">U</i>)，下半亦取山 (<i class="ky">U</i>)，雙山疊合為：山山 (<i class="cd">UU</i>)。`]
     ],
     adv:`• <b style="color:${C2}">「乚」（豎彎鉤）vs「亅 / 乙」（折鉤）辨析</b>：像「儿、<b>元</b>、见、兄」右下角圓轉向上挑的「<b style="color:${C2}">乚</b>」取山 (<i class="ky">U</i>)；若是帶尖角折彎的「<b>乙 / 飞 / 九</b>」斜鉤，則歸入弓 (<i class="ky">N</i>)。`,
     rhyme:"押韻：排／懷／佳，粵音 -aai 平聲",
-    poem:`<b class="tr">崇嶺三峰</b>向上排，<b style="color:${C2}">兒底彎鉤</b> <i class="ky">U</i> 入懷。　<i class="cd">水</i><i class="tr">山</i><i class="cd">弓水</i>「<b style="color:${C1}">涵</b>」於內，<i class="cd">竹土竹</i><i class="tr">山</i>「<b style="color:${C2}">先</b>」更佳。`
+    poem:`<b class="tr">崇嶺三峰</b>向上排，<b style="color:${C2}">兒底彎鉤</b> <i class="ky">U</i> 入懷。　<i class="cd">水弓</i><i class="tr">山</i><i class="cd">水</i>「<b style="color:${C1}">涵</b>」於內，<i class="cd">竹土竹</i><i class="tr">山</i>「<b style="color:${C2}">先</b>」更佳。`
   },
   {
     key:"V", rad:"女", en:"Woman", cat:"第 23 / 26 頁：字形類字根",
@@ -694,19 +694,19 @@ const PAGES = [
     examples:[
       ["基本形 女","#ff5","安","JV",`上寶蓋頭取十 (<i class="ky">J</i>)，下字身「<b class="tr">女</b>」取女 (<i class="ky">V</i>)，連為：十女 (<i class="cd">JV</i>)。`],
       ["輔助形 ㄑ",C1,"丝","VVM",`左右兩個雙撇折「<b style="color:${C1}">ㄑ</b>」取女女 (<i class="cd">VV</i>)，底部長橫取一 (<i class="ky">M</i>)，結為：女女一 (<i class="cd">VVM</i>)。`],
-      ["輔助形 纟",C2,"线","VMII",`左簡體「<b style="color:${C2}">纟</b>」取女一 (<i class="cd">VM</i>)，右「戋」拆為戈戈 (<i class="cd">II</i>)，組為：女一戈戈 (<i class="cd">VMII</i>)。`],
+      ["輔助形 纟",C2,"线","VMI",`左簡體「<b style="color:${C2}">纟</b>」取女一 (<i class="cd">VM</i>)，右「戋」取戈 (<i class="ky">I</i>)，組為：女一戈 (<i class="cd">VMI</i>)。`],
       ["輔助形 ㇂",C3,"衣","YHV",`頂部點橫取卜 (<i class="ky">Y</i>)，左撇取竹 (<i class="ky">H</i>)，底部豎提捺「<b style="color:${C3}">㇂</b>」取女 (<i class="ky">V</i>)，組為：卜竹女 (<i class="cd">YHV</i>)。`]
     ],
-    adv:`• <b style="color:${C2}">簡體三大高頻偏旁口訣</b>：<b>絞絲旁「<span style="color:${C2}">纟</span>」</b>拆女一 (<i class="cd">VM</i>)；<b>言字旁「讠」</b>拆戈女 (<i class="cd">IV</i>)；<b>車字旁「车」</b>拆大手 (<i class="cd">KQ</i>)。熟記這三組，簡體字輸入速度立增一倍！`,
+    adv:`• <b style="color:${C2}">簡體三大高頻偏旁口訣</b>：<b>絞絲旁「<span style="color:${C2}">纟</span>」</b>拆女一 (<i class="cd">VM</i>)；<b>言字旁「讠」</b>拆戈弓 (<i class="cd">IN</i>)；<b>車字旁「车」</b>拆大手 (<i class="cd">KQ</i>)。熟記這三組，簡體字輸入速度立增一倍！`,
     rhyme:"押韻：連／邊／前，粵音 -in 平聲",
-    poem:`<b style="color:${C1}">撇折彎曲</b><i class="tr">女</i>相連，<b style="color:${C2}">纟旁</b>簡化<i class="tr">女</i><i class="cd">一</i>邊。　<i class="cd">一</i><i class="tr">女</i><i class="cd">木竹</i>「<b class="tr">牙</b>」齒白，<i class="tr">女</i><i class="cd">一戈十</i>「<b style="color:${C2}">线</b>」當前。`
+    poem:`<b style="color:${C1}">撇折彎曲</b><i class="tr">女</i>相連，<b style="color:${C2}">纟旁</b>簡化<i class="tr">女</i><i class="cd">一</i>邊。　<i class="cd">一</i><i class="tr">女</i><i class="cd">木竹</i>「<b class="tr">牙</b>」齒白，<i class="tr">女</i><i class="cd">一戈</i>連「<b style="color:${C2}">线</b>」當前。`
   },
   {
     key:"W", rad:"田", en:"Field", cat:"第 24 / 26 頁：字形類字根",
     aux:[
       {g:"囗", c:C1, title:"國字大外框", desc:"四面圍合內有部件（如：图、国、回）"},
       {g:"罒", c:C2, title:"四字頭／網頭", desc:"扁框內包筆畫（如：罗、罢、罪）"},
-      {g:"母", c:C3, title:"母字交叉框", desc:"方框內帶點橫（拆 WYI，如：每）"}
+      {g:"母", c:C3, title:"母字交叉框", desc:"方框內帶點橫（如：每 OWYI）"}
     ],
     slogan:`<span style="color:${C1};font-weight:bold">四面圍框</span>入<i class="tr">田</i>中（<i class="ky">W</i>），<b style="color:${C1}">由甲申电</b>一脈通。`,
     rules:[
@@ -839,7 +839,7 @@ function renderIntroHTML(){
     <div class="tut-content">
       <div class="tut-h y" style="margin-top:2px">▶ 簡體倉頡拆碼宗旨（嚴格對齊內建字庫主碼）</div>
       <div style="font-size:13px;margin-top:2px">
-        本教材逐字對照《快快快樂學簡倉》<b style="color:#5f5">內建規範碼表</b>校訂，徹底根除「簡體字誤套繁體拆碼」之弊。例如：「<i class="ch">见</i>」內建主碼為月中山 (<i class="cd">BLU</i>)，絕非繁體「見」之 BUHU；「<i class="ch">欢</i>」取水弓人 (<i class="cd">ENO</i>)、「<i class="ch">话</i>」取戈女竹十口 (<i class="cd">IVHJR</i>)。全書口訣詩示範字均精選純正簡體字，避開繁簡通用字與跨版同字不同形字對。
+        本教材逐字對照《快快快樂學簡倉》<b style="color:#5f5">內建規範碼表</b>校訂，徹底根除「簡體字誤套繁體拆碼」之弊。例如：「<i class="ch">见</i>」內建主碼為月中山 (<i class="cd">BLU</i>)，絕非繁體「見」之 BUHU；「<i class="ch">欢</i>」取水弓人 (<i class="cd">ENO</i>)、「<i class="ch">话</i>」取戈弓竹十口 (<i class="cd">INHJR</i>)。現時主碼較接近 <b>Windows 倉頡習慣</b>（讠戈弓、钅金、门框戈尸），由 Windows 轉來較易適應，其他拆法多保留作容錯。全書口訣詩示範字均精選純正簡體字，避開繁簡通用字與跨版同字不同形字對。
       </div>
 
       <div class="tut-h g">▶ 廿四基本字根四大分類總覽（<i class="ky">A</i> ～ <i class="ky">Y</i> 鍵）</div>
@@ -896,7 +896,7 @@ function renderSummaryHTML(){
       <div class="tut-h y" style="margin-top:2px">▶ 倉頡取碼次序與分體原則</div>
       <div style="font-size:13px;margin-top:2px">
         • <b>視覺分割（非筆順）：</b>依字形視覺方向「<b>由上至下、由左至右、由外至內</b>」取碼（唯獨走之旁「<b style="color:${C2}">辶</b>」永遠先取第一碼 <i class="ky">Y</i>）。<br>
-        • <b>連體字（最多取 4 碼）：</b>取「<b>首、次、三、尾</b>」四碼（不足四碼則全取，如「<i class="ch">马</i>」取 <i class="cd">NVSM</i>、「<i class="ch">云</i>」取 <i class="cd">MMI</i>）。<br>
+        • <b>連體字（最多取 4 碼）：</b>取「<b>首、次、三、尾</b>」四碼（不足四碼則全取，如「<i class="ch">马</i>」取 <i class="cd">NPM</i>、「<i class="ch">云</i>」取 <i class="cd">MMI</i>）。<br>
         • <b>合體字（最多取 5 碼）：</b>分為「<b>字首</b>」（最左、最上或最外獨立部分，最多取<b>首尾 2 碼</b>）與「<b>字身</b>」（其餘部分，最多取 <b>3 碼</b>）。
       </div>
 
@@ -908,33 +908,33 @@ function renderSummaryHTML(){
         <tbody>
           <tr>
             <td><b style="color:${C1};font-size:16px">讠</b>（言字旁）</td>
-            <td>IV</td>
-            <td style="text-align:left">上點「<b style="color:${C1}">丶</b>」取戈 (<i class="ky">I</i>)，下橫折提取女 (<i class="ky">V</i>)</td>
-            <td style="text-align:left">计 (<i class="cd">IVJ</i>)、认 (<i class="cd">IVO</i>)、话 (<i class="cd">IVHJR</i>)</td>
+            <td>IN</td>
+            <td style="text-align:left">上點「<b style="color:${C1}">丶</b>」取戈 (<i class="ky">I</i>)，下橫折提取弓 (<i class="ky">N</i>)</td>
+            <td style="text-align:left">计 (<i class="cd">INJ</i>)、认 (<i class="cd">INO</i>)、话 (<i class="cd">INHJR</i>)</td>
           </tr>
           <tr>
             <td><b style="color:${C2};font-size:16px">纟</b>（絞絲旁）</td>
             <td>VM</td>
             <td style="text-align:left">上方雙撇折取女 (<i class="ky">V</i>)，下方提筆取一 (<i class="ky">M</i>)</td>
-            <td style="text-align:left">线 (<i class="cd">VMII</i>)、级 (<i class="cd">VMNHE</i>)、经 (<i class="cd">VMNOM</i>)</td>
+            <td style="text-align:left">线 (<i class="cd">VMI</i>)、级 (<i class="cd">VMNHE</i>)、经 (<i class="cd">VMNIM</i>)</td>
           </tr>
           <tr>
             <td><b style="color:${C3};font-size:16px">钅</b>（金字旁）</td>
-            <td>OP / C</td>
-            <td style="text-align:left">筆形拆為人手 (<i class="cd">OP</i>)，或直取部首金 (<i class="ky">C</i>)（普遍容錯）</td>
-            <td style="text-align:left">钟 (<i class="cd">OPL/CL</i>)、针 (<i class="cd">OPJ/CJ</i>)、铁 (<i class="cd">OPHQO</i>)</td>
+            <td>C</td>
+            <td style="text-align:left">直取部首金 (<i class="ky">C</i>)，容錯兼收人手 (<i class="cd">OP</i>) 拆法</td>
+            <td style="text-align:left">钟 (<i class="cd">CL</i>)、针 (<i class="cd">CJ</i>)、铁 (<i class="cd">CHQO</i>)</td>
           </tr>
           <tr>
             <td><b style="color:#ff5;font-size:16px">门</b>（門字框）</td>
-            <td>LS</td>
-            <td style="text-align:left">左直豎取中 (<i class="ky">L</i>)，右橫折鉤取尸 (<i class="ky">S</i>)</td>
-            <td style="text-align:left">问 (<i class="cd">LSR</i>)、间 (<i class="cd">LSA</i>)、闭 (<i class="cd">LSDH</i>)</td>
+            <td>LS / IS</td>
+            <td style="text-align:left">獨用取中尸 (<i class="cd">LS</i>)，作外框取戈尸 (<i class="cd">IS</i>)</td>
+            <td style="text-align:left">问 (<i class="cd">ISDH</i>)、间 (<i class="cd">ISA</i>)、闭 (<i class="cd">ISMJ</i>)</td>
           </tr>
           <tr>
             <td><b style="color:${C1};font-size:16px">车 / 贝 / 见</b></td>
             <td>KQ / BO / BLU</td>
             <td style="text-align:left">车=大手 (<i class="cd">KQ</i>)｜贝=月人 (<i class="cd">BO</i>)｜见=月中山 (<i class="cd">BLU</i>)</td>
-            <td style="text-align:left">转 (<i class="cd">KQQNI</i>)、财 (<i class="cd">BODH</i>)、观 (<i class="cd">EBHU</i>)</td>
+            <td style="text-align:left">转 (<i class="cd">KQQNI</i>)、财 (<i class="cd">BODH</i>)、观 (<i class="cd">EBLU</i>)</td>
           </tr>
         </tbody>
       </table>
